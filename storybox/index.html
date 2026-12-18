@@ -7,22 +7,25 @@
 :lang(en) .cols{grid-template-columns:52px 1fr 1fr}html:lang(en) #chips{flex-wrap:wrap}html:lang(en) #chips i{width:11px}html:lang(en) .toggle{gap:4px}html:lang(en) nav button{padding-inline:11px}
 @media(max-width:640px){.version{display:none}.measure{top:69px;left:18px;right:auto;padding:0;background:none}html:lang(en) nav button{font-size:12px;padding-inline:7px}}
 @media(max-width:380px){header b span{display:none}aside{padding:14px}html:lang(en) #art .row{gap:4px;flex-wrap:wrap}html:lang(en) nav button{padding-inline:5px}html:lang(en) .toggle small{font-size:11px}#restore{padding-inline:4px}}
-#tileDims,#framing{padding:10px 12px;background:#f5f8f5;border-radius:12px;margin:10px 0}#tileDims label,#framing label{white-space:nowrap;font-size:13px}#tileSize{font-size:13px;color:#197765}#square{accent-color:#205c53}#tileDims .num{font-size:14px;margin:4px 0}#tileDims input,#framing input{min-width:0}#thumbBtn{width:76px;min-width:76px;height:76px}#framing .reset{font-size:12px;padding:3px}#tileNote{margin-top:5px}.lidControls{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);background:#fffefbf5;box-shadow:0 5px 25px #67553114;border-radius:18px;padding:6px;width:min(370px,95%)}.lidControls nav{position:static;transform:none;box-shadow:none;padding:0;justify-content:space-between;background:none}.hingeTrack{display:flex;align-items:center;gap:13px;padding:4px 10px 7px;font-size:13px;white-space:nowrap}.hingeTrack input{flex:1;min-width:45px;margin:0;touch-action:none}.hingeTrack output{font:bold 14px monospace;text-align:right;color:#20675a;width:54px}#view{min-height:445px}@media(max-width:640px){.lidControls{bottom:32px}.hint{bottom:6px}.hingeTrack{padding:0 8px 4px}.lidControls nav button{padding-inline:6px}}#fitBox{border-top:1px solid #dce5df;margin-top:12px;padding-top:7px}#fitBox .row{margin-top:7px}#fitBox output{font:600 13px monospace;color:#16675c}#fitBox input{width:100%;margin:6px 0}#fitBox button{font-size:13px}#tileSTL{background:#dceee7;margin:10px 0 4px}#fitChoice{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:3px;background:#e5ede9;border-radius:13px;margin:9px 0 6px}#fitChoice button{padding:8px 2px;min-height:38px;border-radius:10px}#fitChoice button[aria-pressed=true]{color:white;background:#205c53}#fitHelp{color:#47625b}#fineFit summary{cursor:pointer;font-size:13px;color:#32695e;padding:9px 0 3px}#fitState{font-size:12px;color:#32695e}</style>
+#tileDims,#framing{padding:10px 12px;background:#f5f8f5;border-radius:12px;margin:10px 0}#tileDims label,#framing label{white-space:nowrap;font-size:13px}#tileSize{font-size:13px;color:#197765}#square{accent-color:#205c53}#tileDims .num{font-size:14px;margin:4px 0}#tileDims input,#framing input{min-width:0}#thumbBtn{width:76px;min-width:76px;height:76px}#framing .reset{font-size:12px;padding:3px}#tileNote{margin-top:5px}.lidControls{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);background:#fffefbf5;box-shadow:0 5px 25px #67553114;border-radius:18px;padding:6px;width:min(370px,95%)}.lidControls nav{position:static;transform:none;box-shadow:none;padding:0;justify-content:space-between;background:none}.hingeTrack{display:flex;align-items:center;gap:13px;padding:4px 10px 7px;font-size:13px;white-space:nowrap}.hingeTrack input{flex:1;min-width:45px;margin:0;touch-action:none}.hingeTrack output{font:bold 14px monospace;text-align:right;color:#20675a;width:54px}#view{min-height:445px}@media(max-width:640px){.lidControls{bottom:32px}.hint{bottom:6px}.hingeTrack{padding:0 8px 4px}.lidControls nav button{padding-inline:6px}}#fitBox{border-top:1px solid #dce5df;margin-top:12px;padding-top:7px}#fitBox .row{margin-top:7px}#fitBox output{font:600 13px monospace;color:#16675c}#fitBox input{width:100%;margin:6px 0}#fitBox button{font-size:13px}#tileSTL{background:#dceee7;margin:10px 0 4px}#fitBox .fitEnds{display:flex;justify-content:space-between;font-size:12px;color:#47665f;margin:-4px 0 6px}
+#fitBox .fitDir{font-size:12px;line-height:22px;border-radius:8px;padding:0 7px;background:#e3eee9;color:#21594f;font-weight:600}
+#fitBox .fitDir.moving{color:white;background:#176b5e}
+#fitBox .row{gap:3px}#fitBox input[type=range]{touch-action:pan-y;margin:5px 0 7px}
+#fitBox .row label{font-size:13px}#fitBox output{font-size:12px}
+html:lang(en) #fitBox .row label{max-width:39%}
+</style>
 <header><div class="flex"><svg viewBox="0 0 44 44" fill="none"><rect width="44" height="44" rx="14" fill="#21594f"/><path d="M8 14Q15 12 22 17Q28 12 36 14V31Q29 29 22 34Q15 29 8 31Z" fill="#fff5dd"/><path d="M22 17V34" stroke="#21594f" stroke-width="2"/><path d="M22 4L24 8L28 10L24 11L22 15L20 11L16 10L20 8Z" fill="#ffc084"/></svg><b>Zack 3D <span>　模型實驗室</span></b></div><div class="flex"><span class="version">STORY BOX　/　V42</span><select id="language" aria-label="語言"><option value="auto">自動 · 繁中</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="en" lang="en">English</option></select></div></header>
 <main><article id="view"><canvas id="stage" aria-label="玩具盒 3D 預覽"></canvas><section><div class="tag">STORYBOOK SERIES　01</div><h1>繪本故事玩具盒</h1></section><div class="measure" id="measure"></div><div id="err"></div>
 <div class="lidControls"><label class="hingeTrack"><b>開蓋角度</b><input id="lidAngle" type="range" aria-label="開蓋角度" min="0" max="185" step="0.1" value="0"><output id="deg">0°</output></label><nav><button id="closeB" class="active">闔上</button><button id="openB">打開</button><button id="parts">拆件</button><button id="home">↺ 復位視角</button></nav></div><div class="hint">拖曳旋轉　·　滾輪或雙指縮放</div></article>
 <aside><div class="row"><h2>尺寸連動 <small>／ mm</small></h2><button class="reset" id="reset">↺ 恢復預設</button></div><div class="cols"><small>方向</small><b>盒身外尺寸</b><b>容量內尺寸</b></div><div id="fields"></div><div class="note"><div id="inside"></div>內寬深量下盒直壁，高度量合蓋中央淨空。圓角處較窄，外尺寸不含直紋與後鉸鏈。<div id="ribs"></div><div id="hingeInfo"></div></div><hr>
 <label class="row toggle" style="margin-bottom:8px"><b>前扣寬度</b><span class="flex"><small>隨盒寬自動調整</small><input type="checkbox" role="switch" id="autoLatch" checked></span></label><div class="row"><input type="range" min="26" max="70" step="0.1" id="latchRange" aria-label="前扣寬度"><input id="latchNumber" aria-label="手動前扣寬度" class="num" type="number" min="26" max="70" step="0.1" style="width:72px"><small>mm</small></div><div class="note" id="latchNote"></div><hr><label class="row toggle"><b>中央飾板</b><span class="flex"><small id="tileState">有飾板</small><input role="switch" type="checkbox" checked id="tile"></span></label><div id="art"><div id="tileDims"><div class="row"><label class="flex"><input type="checkbox" id="square" checked>正方形</label><b id="tileSize"></b></div><div id="tileFirst"><div class="row"><label for="tileNum0">飾板寬</label><input class="tileSlide" type="range" id="tileRange0" aria-label="飾板寬" min="42" max="80" step="0.1"><input class="num" style="width:65px" id="tileNum0" type="number" min="42" max="80" step="0.1"></div></div><div id="tileSecond"><div class="row"><label for="tileNum1">飾板高</label><input class="tileSlide" type="range" id="tileRange1" aria-label="飾板高" min="30" max="80" step="0.1"><input class="num" style="width:65px" id="tileNum1" type="number" min="30" max="80" step="0.1"></div></div><div class="note" id="tileNote"></div>
-<div id="fitBox"><div class="row"><b>飾板鬆緊</b><small id="fitState"></small></div>
-<div id="fitChoice" role="group" aria-label="飾板鬆緊"><button id="snug" type="button">緊一點</button><button id="fitReset" type="button">標準</button><button id="easy" type="button">鬆一點</button></div>
-<div class="note" id="fitHelp"></div>
-<details id="fineFit"><summary>進階微調</summary>
-<div class="row"><label for="nubFit">凸點退讓量</label><output id="nubVal"></output></div>
-<input type="range" id="nubFit" min="-0.05" max="0.15" step="0.025" value="0">
+<div id="fitBox"><div class="row"><b>飾板鬆緊</b><button id="fitReset" class="reset">恢復原配合</button></div>
+<div class="row"><label for="nubFit">凸點退讓量</label><span class="fitDir" id="nubDir" aria-live="polite"></span><output id="nubVal"></output></div>
+<input type="range" id="nubFit" min="-0.05" max="0.15" step="0.025" value="0"><div class="fitEnds"><span>← 緊一點</span><span>鬆一點 →</span></div>
 <div class="note" id="nubHint"></div>
-<div class="row"><label for="bookFit">書本單邊加隙</label><output id="bookVal"></output></div>
-<input type="range" id="bookFit" min="0" max="0.2" step="0.05" value="0">
-</details>
+<div class="row"><label for="bookFit">書本單邊加隙</label><span class="fitDir" id="bookDir" aria-live="polite"></span><output id="bookVal"></output></div>
+<input type="range" id="bookFit" min="0" max="0.2" step="0.05" value="0"><div class="fitEnds"><span>← 緊一點</span><span>鬆一點 →</span></div>
+<div class="note">兩項歸零即為原配合。只調整背面書本與四個凸點，外框和盒蓋不變。</div>
 <button class="secondary" id="tileSTL">↓ 只下載飾板 STL</button><div class="note">正面朝下，可直接切片。圖片僅供預覽。</div></div></div><div class="flex"><button id="thumbBtn" title="放大看飾板" aria-label="放大看飾板"><canvas width="480" height="480" id="thumb"></canvas></button><div style="flex:1"><div class="row"><button class="secondary" id="pick">上傳圖片</button><button class="reset" id="restore">還原小魚</button></div><input type="file" id="upload" hidden accept="image/png,image/jpeg,image/webp"><div class="row"><select id="count" aria-label="圖片色數"><option value="2" >2 色</option><option value="3" >3 色</option><option value="4" selected>4 色</option><option value="5" >5 色</option><option value="6" >6 色</option><option value="7" >7 色</option><option value="8" >8 色</option></select><div id="chips" class="flex"></div></div></div></div><label class="row" style="margin-top:10px">圖片範圍<select id="fit"><option value="cover">滿版裁切</option><option value="contain">完整顯示・補底色</option><option value="extend">完整顯示・延伸邊緣</option></select></label><div id="framing"><div id="zoomRow"><label class="row">圖片縮放<input type="range" id="artZoom" min="100" max="300" value="100"></label></div><div id="panX"><label class="row">水平位置<input type="range" id="offsetX" min="0" max="100" value="50"></label></div><div id="panY"><label class="row">垂直位置<input type="range" id="offsetY" min="0" max="100" value="50"></label></div><div class="row"><small id="artInfo"></small><button class="reset" id="centerArt">重設取景</button></div></div><div id="artmsg" role="status" class="note">點縮圖放大。圖片只在本機預覽，不寫入 SCAD。</div></div><div class="row"><h2>配色預覽</h2><small id="palette"></small></div><div id="colors"></div><hr>
 <div class="row"><h2>預估列印時間</h2><b id="duration"></b></div><div class="note" id="source"></div><details><summary>切片條件與分件時間</summary><div id="times"></div>H2C · 0.4 mm 噴嘴 · PLA Basic · 0.2 mm 層高 · 15% 填充 · 一般緊貼支撐。逐件比較模型列印時間，不含熱床準備、多色換料或清料。</details><hr><div class="row"><h2>尺寸代碼</h2><small>貼上代碼後按 Enter</small></div>
 <div class="flex codeRow"><input id="code" aria-label="尺寸代碼" inputmode="numeric" maxlength="12"><button class="primary" id="copy">複製代碼</button></div><div class="note" id="msg" role="status">代碼只記錄寬、深、總高。</div>
@@ -86,9 +89,8 @@ const region=(new URLSearchParams(location.search).get('country')||new URLSearch
  $('language').setAttribute('aria-label',english?'Language':'語言');
 }
 for(const pair of ['完整顯示・延伸邊緣|Fit · Extend edges','正方形|Square','飾板寬|Tile width','飾板高|Tile height','水平位置|Horizontal','垂直位置|Vertical','圖片縮放|Zoom','重設取景|Recenter'])translations.set(...pair.split('|'));
-translations.set('開蓋角度','Lid angle');for(const pair of ['飾板鬆緊|Tile fit','恢復原配合|Reset fit','凸點退讓量|Nub reduction','書本單邊加隙|Extra book clearance per side','兩項歸零即為原配合。只調整背面書本與四個凸點，外框和盒蓋不變。|Zero keeps the original fit. Only the book and four nubs change. The rim and lid stay the same.','↓ 只下載飾板 STL|↓ Download tile only · STL','正面朝下，可直接切片。圖片僅供預覽。|Face down for slicing. Artwork is preview-only.'])translations.set(...pair.split('|'));
-for(const pair of ['緊一點|Tighter','標準|Standard','鬆一點|Looser','進階微調|Fine-tune'])translations.set(...pair.split('|'));
-function initLanguage(){
+translations.set('開蓋角度','Lid angle');for(const pair of ['飾板鬆緊|Tile fit','恢復原配合|Reset fit','凸點退讓量|Nub reduction','書本單邊加隙|Book gap / side','兩項歸零即為原配合。只調整背面書本與四個凸點，外框和盒蓋不變。|Zero keeps the original fit. Only the book and four nubs change. The rim and lid stay the same.','↓ 只下載飾板 STL|↓ Download tile only · STL','正面朝下，可直接切片。圖片僅供預覽。|Face down for slicing. Artwork is preview-only.'])translations.set(...pair.split('|'));
+translations.set('← 緊一點','← Tighter');translations.set('鬆一點 →','Looser →');function initLanguage(){
  const walk=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
  for(let node;node=walk.nextNode();){
  if(['STYLE','SCRIPT'].includes(node.parentElement.tagName))continue;
@@ -165,27 +167,32 @@ function prepareRings(o,levels){
 const rebuildLid=prepareRings(pieces[1].o,[38,36.15]),rebuildPlate=prepareRings(pieces[3].o,[36.15]);
 let tileRequest=[50,50],tw=50,th=50,renderTimer;
 const bookNormals=new Float32Array(un(data[3][2]));
-const fitPresets=[
- ['snug',-.025,0,'飾板容易掉出來時，選這個讓凸點扣得更緊。','For a tile that slips out. The nubs grip more firmly.'],
- ['fitReset',0,0,'初次列印用標準。調整後只需重印飾板。','Start here for your first print. To change the fit, reprint only the tile.'],
- ['easy',.025,.1,'太難壓入時，讓書本和凸點多留一點空間。','If the tile is hard to press in, this adds room around the book and nubs.']
-];
+const fitMotion={nub:0,book:0},lastFit={nub:0,book:0};
+function fitDirection(id){
+ const val=+$(id+'Fit').value,dir=fitMotion[id];
+ const [cn,en]=dir>0?['正在調鬆 →','Loosening →']:dir<0?['← 正在調緊','← Tightening']:val>0?['比預設鬆','Looser']:val<0?['比預設緊','Tighter']:['預設','Default'];
+ $(id+'Dir').classList.toggle('moving',dir!==0);say(id+'Dir',cn,en);
+ lastFit[id]=val;
+}
 function fitLabel(){
  const n=+$('nubFit').value,b=+$('bookFit').value;
- const chosen=fitPresets.find(r=>r[1]===n&&r[2]===b);
- for(const r of fitPresets)$(r[0]).setAttribute('aria-pressed',String(r===chosen));
- say('fitState',chosen?'':'自訂',chosen?'':'Custom');
- say('fitHelp',chosen?chosen[3]:'已使用自訂數值。選「標準」即可恢復。',chosen?chosen[4]:'Custom fit. Select Standard to reset.');
  for(const [id,x] of [['nub',n],['book',b]]){
- const slider=$(id+'Fit');slider.style.setProperty('--x',(x-slider.min)/(slider.max-slider.min)*100+'%');
+ fitDirection(id);const slider=$(id+'Fit');slider.style.setProperty('--x',(x-slider.min)/(slider.max-slider.min)*100+'%');
  $(id+'Val').textContent=(x>0?'+':'')+x.toFixed(id==='nub'?3:2)+' mm'}
  const v=Math.abs(.05-n).toFixed(3)+' mm';
  say('nubHint',n<.05?'每側凸點壓入 '+v:n>.05?'每側留隙 '+v+'，可能鬆脫。':'凸點剛好接觸，無預壓。',n<.05?'Interference per side '+v:n>.05?'Gap per side '+v+'. May fit loosely.':'Nubs just touch, no preload.')
 }
 function fitName(){return '-B'+(+$('bookFit').value).toFixed(2)+'-N'+(+$('nubFit').value).toFixed(3)}
-for(const id of ['nubFit','bookFit'])$(id).oninput=()=>update();
-function zeroFit(){$('nubFit').value=$('bookFit').value=0}
-for(const [id,n,b] of fitPresets)$(id).onclick=()=>{$('nubFit').value=n;$('bookFit').value=b;update()};
+for(const id of ['nub','book']){
+ const slider=$(id+'Fit');let held=false,timer;
+ const end=()=>{clearTimeout(timer);held=false;fitMotion[id]=0;fitDirection(id)};
+ slider.addEventListener('pointerdown',()=>{clearTimeout(timer);held=true;lastFit[id]=+slider.value});
+ for(const event of ['pointerup','pointercancel'])window.addEventListener(event,()=>{if(held)end()},true);
+ slider.addEventListener('blur',end);
+ slider.oninput=()=>{clearTimeout(timer);fitMotion[id]=Math.sign(+slider.value-lastFit[id]);fitDirection(id);update();if(!held)timer=setTimeout(end,850)};
+}
+function zeroFit(){fitMotion.nub=fitMotion.book=0;$('nubFit').value=$('bookFit').value=0}
+$('fitReset').onclick=()=>{zeroFit();update()};
 $('tileSTL').onclick=()=>{
  const g=pieces[3].o.geometry,idx=g.index.array,v=g.attributes.position;
  const buf=new ArrayBuffer(84+idx.length/3*50),out=new DataView(buf);out.setUint32(80,idx.length/3,true);
