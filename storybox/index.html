@@ -334,10 +334,37 @@ html:lang(en) .lidControls button .ic{display:none}
  #framing .frameFooter11 small{font-size:11px}#centerArt{font-size:12px}
 }
 
+/* Settings shared with the MakerWorld customizer */
+#mwBridge{margin:4px 0 16px;background:#f3f7f5;color:var(--ink,#1d3a37);border:1px solid #dce8e2;border-radius:13px;overflow:hidden;min-width:0}
+#mwBridge summary{cursor:pointer;display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:#145e52;padding:12px 14px;min-height:44px;list-style:none}
+#mwBridge summary::-webkit-details-marker{display:none}
+#mwBridge summary:hover{background:#eaf3ee}
+#mwBridge summary:after{content:'';width:7px;height:7px;border:solid currentColor;border-width:0 1.7px 1.7px 0;margin:-4px 3px 0 auto;transform:rotate(45deg)}
+#mwBridge[open] summary:after{transform:rotate(225deg);margin-top:4px}
+#mwBridge .mwInside{padding:0 13px 12px}
+#mwBridge .note{margin:0 0 10px;line-height:1.65}
+#mwBridge .mwLine{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px;align-items:center}
+#mwBridge .mwLine+.mwLine{margin-top:8px}
+#mwBridge .mwCurrent{background:transparent;border:none;letter-spacing:.3px;font-family:ui-monospace,monospace;color:#315f57;word-break:break-all;line-height:1.4;font-size:12px;font-variant-numeric:tabular-nums;user-select:all}
+#mwBridge .mwLine button{padding:0 12px;border-radius:9px;min-height:38px;white-space:nowrap;font-size:13px;display:flex;align-items:center;justify-content:center;font-weight:700;gap:5px}
+#mwBridge .mwLine button:focus-visible,#mwBridge input:focus-visible,#mwBridge summary:focus-visible{outline:2px solid #157867;outline-offset:-2px}
+#mwBridge .mwLine svg{height:15px;width:15px}
+#mwCopy{background:#155d51;color:white;border:1px solid #155d51}
+#mwCopy:hover{background:#104a40}
+#mwApply{background:#fff;color:#155d51;border:1px solid #c4d7cd}
+#mwApply:hover{background:#e4f1eb}
+#mwPaste{border-radius:9px;border:1px solid #cedbd5;background:white;color:#183c34;padding:7px 9px;font-size:13px;width:100%;min-width:0;height:38px}
+#mwPaste[aria-invalid="true"]{border-color:#a73718}
+#mwStatus{display:block;color:#126150;font-size:12px;font-weight:600;line-height:1.6;margin-top:7px;overflow-wrap:anywhere}
+#mwStatus:empty{display:none}
+#mwStatus.bad{color:#993814}
+@media(max-width:390px){#mwBridge .mwInside{padding-left:10px;padding-right:10px}#mwBridge .mwLine button{padding:0 9px}#mwBridge .mwLine svg{display:none}#mwPaste{font-size:12px}#mwBridge .mwCurrent{letter-spacing:0}}
+@media(pointer:coarse){#mwBridge .mwLine button,#mwPaste{min-height:42px}}
+
 </style>
 <body>
 <header id="topstrip">
- <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B10.2</span></div>
+ <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B10.3</span></div>
  <div class="actions">
  <button id="undo10" class="ico" title="復原" aria-label="復原" disabled><svg class="ic undo" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 3 11l6 6M3 11h11a6 6 0 0 1 6 6v2"/></svg></button>
  <button id="redo10" class="ico" title="重做" aria-label="重做" disabled><svg class="ic redo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l6 6-6 6m6-6H10a6 6 0 0 0-6 6v2"/></svg></button>
@@ -401,6 +428,15 @@ html:lang(en) .lidControls button .ic{display:none}
     <div class="row titleRow"><h2>盒子尺寸</h2><button class="utility" id="showDims" aria-pressed="false"><svg class="ic ruler" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 15 13-13 7 7L9 22zM12 5l3 3M9 8l2 2M6 11l3 3"/></svg><span>標示尺寸</span></button></div>
     <div class="note measureNote">外尺寸與容量連動，兩欄都可以輸入。單位為 mm。</div>
     <div id="sizePresets"><button data-size="0">小型</button><button data-size="1">標準</button><button data-size="2">加大</button></div>
+    <details id="mwBridge">
+     <summary><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 13.5a4.5 4.5 0 0 0 6.5 0l4-4a4.6 4.6 0 0 0-6.5-6.5l-2.4 2.4M14.5 10.5a4.5 4.5 0 0 0-6.5 0l-4 4A4.6 4.6 0 0 0 10.5 21l2.4-2.4"/></svg><span>MakerWorld 設定碼</span></summary>
+     <div class="mwInside">
+      <p class="note">把設定碼貼到 MW 的 BoxCode，就能沿用盒身、前扣、紋路和飾板設定。圖片和配色留在網頁。</p>
+      <div class="mwLine"><code id="mwCurrent" class="mwCurrent" dir="ltr"></code><button id="mwCopy" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5v-.5A1.5 1.5 0 0 0 13.5 3h-9A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H5"/></svg><span>複製設定碼</span></button></div>
+      <div class="mwLine"><input type="text" id="mwPaste" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="96" aria-label="貼上 BoxCode 或尺寸代碼" aria-describedby="mwStatus" dir="ltr"><button id="mwApply" type="button">套用</button></div>
+      <output id="mwStatus" role="status" aria-live="polite"></output>
+     </div>
+    </details>
     <div class="cols"><small>方向</small><b>盒身外尺寸</b><b>容量內尺寸</b></div><div id="fields"></div><div class="note"><div id="inside"></div>內寬深量下盒直壁，高度量合蓋中央淨空。圓角處較窄，外尺寸不含外凸紋路與後鉸鏈。<div id="hingeInfo"></div></div><hr><div id="pocketPanel"><label class="row toggle"><b>前扣兩側擴容</b><input type="checkbox" role="switch" id="expandFront" autocomplete="off"></label>
 <div class="note" id="spaceInfo"></div><button type="button" class="reset" id="viewPockets">查看內側</button></div><hr><div id="latch10"><label class="row toggle" style="margin-bottom:8px"><b>前扣寬度</b><span class="flex"><small>隨盒寬自動調整</small><input type="checkbox" role="switch" id="autoLatch" autocomplete="off"></span></label><div class="row"><input type="range" min="26" max="70" step="0.1" id="latchRange" value="50" aria-label="前扣寬度"><input id="latchNumber" value="50" aria-label="手動前扣寬度" class="num" type="number" min="26" max="70" step="0.1" style="width:72px"><small>mm</small></div><div class="note" id="latchNote"></div></div><hr><div class="row"><h2>尺寸代碼</h2><small>貼上代碼後按 Enter</small></div>
 <div class="flex codeRow"><input id="code" aria-label="尺寸代碼" inputmode="numeric" maxlength="12"><button class="btn secondary" id="copy">複製代碼</button></div><div class="note" id="msg" role="status">代碼只記錄寬、深、總高。</div>
@@ -537,9 +573,91 @@ const region=(new URLSearchParams(location.search).get('country')||new URLSearch
 }
 for(const pair of ['完整顯示・延伸邊緣|Fit · Extend edges','正方形|Square','飾板寬|Tile width','飾板高|Tile height','水平位置|Horizontal','垂直位置|Vertical','圖片縮放|Zoom','重設取景|Recenter'])translations.set(...pair.split('|'));
 translations.set('開蓋角度','Lid angle');for(const pair of ['飾板鬆緊|Tile fit','恢復原配合|Reset fit','凸點退讓量|Nub reduction','嵌合單邊加隙|Gap per side','兩項歸零即為原配合。只調整背面嵌合處與四個凸點，外框和盒蓋不變。|Zero keeps the original fit. Only the insert and four nubs change. The rim and lid stay the same.','↓ 只下載飾板 STL|↓ Download tile only · STL','正面朝下，可直接切片。圖片僅供預覽。|Face down for slicing. Artwork is preview-only.'])translations.set(...pair.split('|'));
-translations.set('← 緊一點','← Tighter');translations.set('鬆一點 →','Looser →');for(const pair of ['前扣兩側擴容|Expand beside the latch','查看內側|Look inside','盒身紋路|Wall texture','重設紋路|Reset texture','直條|Vertical','橫條|Horizontal','波浪|Waves','凹點|Dimples','絨毛|Fuzzy','素面|Plain','套用 B7|Use B7','直條，外凸 0.8 mm、內凹 0.4 mm|Vertical, raised 0.8 mm and recessed 0.4 mm','外凸|Raise','內凹|Depth','間距|Pitch','條寬|Width','擺幅|Sway','波長|Cycle','點距|Pitch','直徑|Size','抖動幅度|Offset','取樣點距|Spacing'])translations.set(...pair.split('|'));
+translations.set('← 緊一點','← Tighter');translations.set('鬆一點 →','Looser →');for(const pair of ['前扣兩側擴容|Expand beside the latch','查看內側|Look inside','盒身紋路|Wall texture','重設紋路|Reset texture','直條|Vertical','橫條|Horizontal','波浪|Waves','凹點|Dimples','絨毛|Fuzzy','素面|Smooth','套用 B7|Use B7','直條，外凸 0.8 mm、內凹 0.4 mm|Vertical, raised 0.8 mm and recessed 0.4 mm','外凸|Raise','內凹|Depth','間距|Pitch','條寬|Width','擺幅|Sway','波長|Cycle','點距|Pitch','直徑|Size','抖動幅度|Offset','取樣點距|Spacing'])translations.set(...pair.split('|'));
 for(const [k,v] of Object.entries({"模型實驗室": "Model Lab", "復原": "Undo", "重做": "Redo", "恢復預設": "Reset all", "我的設計": "My designs", "匯出模型": "Export", "零件標記": "Part labels", "標示尺寸": "Show dimensions", "儲存預覽圖": "Save image", "放大檢視": "Focus view", "飾板": "Tile", "盒身紋路": "Wall texture", "前扣": "Latch", "盒蓋配色": "Lid color", "前扣兩側擴容": "Expand beside the latch", "復位視角": "Reset view", "拉近": "Zoom in", "拉遠": "Zoom out", "左鍵旋轉　·　中鍵平移　·　滾輪縮放　·　點選零件編輯": "Left drag to rotate · Middle drag to pan · Scroll to zoom · Click to edit", "回到全景": "Full view", "自訂設定": "Customize", "紋路": "Texture", "尺寸": "Size", "配色": "Color", "細看紋路": "Inspect", "紋路調整": "Adjust texture", "重設": "Reset", "套用 B7 直條": "Use B7 ribs", "快速配色": "Quick colors", "盒子尺寸": "Box dimensions", "外尺寸與容量連動，兩欄都可以輸入。單位為 mm。": "Edit outside or inside dimensions in mm. Both update together.", "小型": "Small", "標準": "Standard", "加大": "Large", "配色組合": "Color sets", "零件配色": "Part colors", "點盒子選擇零件，再選顏色或輸入色碼。": "Select a part in the preview, then choose a color or enter a hex code.", "盒身": "Body", "盒蓋": "Lid", "飾板底色": "Tile base", "配色可存入設計和預覽圖。STL 與 SCAD 不含預覽色，請在切片時指定線材。": "Saved designs and pictures include your colors. Assign filament in the slicer for STL or SCAD.", "飾板圖案": "Tile design", "試用四色魚": "Try 4-color fish", "選用範例，或上傳純色圖案來分件。": "Choose the sample or upload a simple graphic.", "分色 3MF": "Color 3MF", "3MF 請用 Bambu Studio 開啟為專案。預設 H2C、0.4 mm 噴嘴、PLA。請核對機型與線材，再切片檢查細線。": "Open 3MF as a project in Bambu Studio. Defaults are H2C, 0.4 mm nozzle and PLA. Check printer, filaments and thin lines before printing.", "讀取 Blender 配色": "Load Blender colors", "怎麼用？": "How it works", "在 Blender 修改各材質的「基礎色」，保留材質名稱。匯出 Wavefront OBJ 並勾選材質，選取旁邊的 .mtl 檔即可套色。只讀取純色，不會改變模型形狀。": "Change each material’s Base Color in Blender. Keep the material names, export OBJ with materials and select its .mtl file here. Imports flat colors only. Geometry stays unchanged.", "進階配合與單件輸出": "Fit & tile export", "下載素面飾板 STL": "Blank tile STL", "正面朝下。素面 STL 不含分色圖案。": "Print face down. The blank STL has no inlay.", "目前使用一體式素蓋": "Plain lid selected", "開啟上方開關，可以加一片可拆換的飾板，調整大小、配色或匯出自己的分色圖案。": "Turn on the switch above to add a removable tile, set its size and color, or export a multicolor design.", "加上飾板": "Add tile", "比較": "Compare", "儲存設計": "Save design", "關閉": "Close", "設計名稱": "Design name", "儲存副本": "Save a copy", "載入設計檔": "Import design", "下載目前設計檔": "Save current file", "列印零件": "Print parts", "整組零件": "All parts", "可調模型": "Editable", "預估列印時間": "Estimated print time", "依基礎盒型估算，實際時間以切片結果為準。": "Based on the original shell. Check actual time in your slicer.", "STL 不含顏色。更改擴容後，盒蓋和盒身請一起匯出。": "STL files are uncolored. Export a matching base and lid after changing the front bays."}))translations.set(k,v);
 for(const pair of ['圖片大小|Image size','圖片大小百分比|Image size in percent','常用比例|Scale presets','調整位置|Position','重設取景|Reset view'])translations.set(...pair.split('|'));
+// Z1 uses 18 two-character base-36 fields and a two-character checksum.
+// Only active geometry settings travel between the editors.
+const mwTexts=[["MakerWorld 設定碼","MakerWorld code"],["複製設定碼","Copy code"],["套用","Apply"],["貼上 BoxCode 或尺寸代碼","Paste a BoxCode or size code"],["把設定碼貼到 MW 的 BoxCode，就能沿用盒身、前扣、紋路和飾板設定。圖片和配色留在網頁。","Paste this code into BoxCode on MakerWorld to transfer the box, latch, texture and tile settings. Artwork and colors stay here."],["已套用設定","Settings applied"],["請檢查代碼是否完整","Check that the code is complete"],["設定碼已複製","Code copied"],["已選取設定碼，請複製","Code selected. Copy it manually."],["已套用尺寸","Dimensions applied"],["已貼上設定碼，按「套用」確認","Code pasted. Click Apply to confirm."]];
+for(const [a,b] of mwTexts)translations.set(a,b);
+let mwMessage=0;
+function mwChecksum(a){let h=29;for(let i=0;i<18;i++)h=(h*37+a[i]+i)%1296;return h}
+function mwCode(){
+ const t=styles9[textureKind],flags=($('expandFront').checked?1:0)+($('tile').checked?2:0)+($('square').checked?4:0);
+ const data=[(dims[0]-100)*10,(dims[1]-90)*10,(dims[2]-36)*10,textureKind,
+  autoLatch.checked?0:latchSize()*10,flags,tw*10,th*10,$('bookFit').value*20,$('nubFit').value*40+2,
+  t.ribOut*20,t.ribIn*20,t.ratio/5,t.space*100,t.sway*20,t.length*2,t.dia*10,t.amp*100].map(Math.round);
+ data.push(mwChecksum(data));
+ return 'Z1'+data.map(n=>n.toString(36).padStart(2,'0')).join('').toUpperCase()
+}
+function mwDecode(raw){
+ const s=raw.trim().replace(/^(?:ECHO:\s*)?["']?BoxCode\s*=\s*["']?/i,'').replace(/["']$/,'').replace(/\s/g,'').toUpperCase();
+ if(/^(?:[0-9]{9}|[0-9]{12})$/.test(s)){
+  const n=s.length/3,d=[0,1,2].map(i=>Number(s.slice(i*n,i*n+n))/(n===4?10:1));
+  return d.every((x,i)=>x>=limits[i][0]&&x<=limits[i][1])?{dims:d}:null
+ }
+ if(!/^Z1[0-9A-Z]{38}$/.test(s))return null;
+ const v=s.slice(2).match(/../g).map(x=>parseInt(x,36)),k=v[3],sp=v[13];
+ if(v[18]!==mwChecksum(v)||v[0]<50||v[0]>800||v[1]>900||v[2]>240||k>5||
+    v[4]!==0&&(v[4]<260||v[4]>Math.min(700,v[0]+530))||v[5]>7||
+    v[6]<420||v[6]>800||v[7]<300||v[7]>Math.min(800,v[1]+580)||v[5]>=4&&v[6]!==v[7]||
+    v[8]>4||v[9]>8||v[10]>16||v[11]>12||v[12]<6||v[12]>14||
+    sp<[240,180,280,300,45,0][k]||sp>[800,900,800,900,180,900][k]||sp%(k===4?5:10)||
+    v[14]>40||v[15]<14||v[15]>48||v[16]<20||v[16]>84||v[17]>35)return null;
+ const a=snapshot10();
+ a.dims=[(1000+v[0])/10,(900+v[1])/10,(360+v[2])/10];
+ a.checks=[!v[4],!!(v[5]&1),!!(v[5]&2),!!(v[5]&4)];
+ if(v[4])a.manual=v[4]/10;
+ a.request=[v[6]/10,v[7]/10];a.nums[0]=(v[9]-2)/40;a.nums[1]=v[8]/20;a.kind=k;
+ a.styles[k]={ribOut:k<3?v[10]/20:0,ribIn:k<4?v[11]/20:0,ratio:v[12]*5,space:k===5?2.7:sp/100,sway:v[14]/20,length:v[15]/2,dia:v[16]/10,amp:v[17]/100};
+ return a
+}
+function mwStatus(id){
+ mwMessage=id;
+ $('mwPaste').setAttribute('aria-invalid',String(id===6));
+ $('mwStatus').classList.toggle('bad',id===6);
+ $('mwStatus').textContent=id?tx(...mwTexts[id]):''
+}
+function mwReflect(){
+ const code=mwCode();
+ if($('mwCurrent').textContent!==code){$('mwCurrent').textContent=code;if(mwMessage===5||mwMessage===7||mwMessage===9)mwStatus(0)}
+}
+function mwApply(){
+ const a=mwDecode($('mwPaste').value);
+ if(!a){mwStatus(6);$('mwPaste').focus();$('mwPaste').select();return false}
+ if(compareState10)return false;
+ commit10();
+ if(a.styles){restoreState10(a);renderArt()}else{dims=a.dims;update()}
+ commit10();
+ $('mwPaste').value='';mwStatus(a.styles?5:9);return true
+}
+function mwSetup(){
+ const input=$('mwPaste');
+ const translate=()=>{input.placeholder=innerWidth<=410?'BoxCode':tx(...mwTexts[3]);mwStatus(mwMessage)};
+ translate();$('language').addEventListener('change',translate);window.addEventListener('languagechange',translate);
+ $('mwCopy').onclick=async()=>{
+  const c=mwCode();mwReflect();
+  try{await navigator.clipboard.writeText(c);if(mwCode()===c)mwStatus(7)}
+  catch{
+   const sel=window.getSelection(),range=document.createRange();
+   range.selectNodeContents($('mwCurrent'));sel.removeAllRanges();sel.addRange(range);
+   let ok=false;try{ok=document.execCommand('copy')}catch{}
+   if(ok)sel.removeAllRanges();mwStatus(ok?7:8)
+  }
+ };
+ $('mwApply').onclick=mwApply;
+ input.oninput=()=>mwStatus(input.value.trim()?10:0);
+ input.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();mwApply()}};
+ const reveal=()=>{const e=$('editor'),b=$('mwBridge');if(b.open&&e.clientHeight<570)e.scrollTop+=Math.round(b.getBoundingClientRect().top-e.getBoundingClientRect().top-8)};
+ $('mwBridge').addEventListener('toggle',reveal);
+ const visit=()=>{
+  if(!/^#mw(?:$|=)/i.test(location.hash)||compareState10)return;
+  chooseTab10(1);$('mwBridge').open=true;$('editor').scrollTop=0;reveal();
+  if(location.hash.length>4){input.value=location.hash.slice(4,100);mwStatus(mwDecode(input.value)?10:6)}
+ };
+ window.addEventListener('hashchange',visit);visit();mwReflect()
+}
+
 function initLanguage(){
  const walk=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
  for(let node;node=walk.nextNode();){
@@ -1260,7 +1378,7 @@ if(o===pieces[2].o){let old=15+9.7*(1-Math.sqrt(1-cl((a-11.28)/18)**2)),target=2
  rebuildLid();rebuildPlate();ribs();buildSkin();setPockets();timing();floorLimit();
  dims.forEach((x,i)=>{let r=$('r'+i);r.value=x;for(let p of ['n','in']){let e=$(p+i);if(e!==document.activeElement)e.value=rnd(x-(p==='in'?loss[i]:0))}r.style.setProperty('--x',100*(x-r.min)/(r.max-r.min)+'%')});
  const precise=dims.some(x=>!Number.isInteger(x));
- $('code').value=dims.map(x=>String(precise?Math.round(x*10):x).padStart(precise?4:3,'0')).join('');$('measure').textContent=dims.join(' × ')+' mm';say('msg','代碼只記錄寬、深、總高。','The code stores width, depth and total height only.');reflect10();draw()
+ $('code').value=dims.map(x=>String(precise?Math.round(x*10):x).padStart(precise?4:3,'0')).join('');$('measure').textContent=dims.join(' × ')+' mm';say('msg','代碼只記錄寬、深、總高。','The code stores width, depth and total height only.');mwReflect();reflect10();draw()
 }
 limits.forEach(([lo,hi],i)=>{
  let name=['寬','深','高'][i];
@@ -1560,7 +1678,7 @@ window.profileSource10="H4sIAAAAAAAC/+y9i3PbRrI3+q+gdCpfJXdhBQBJPaKzt67XiZM9eaxP
 // Studio controls are intentionally local. The printable geometry stays in pieces.
 const tx=(zh,en)=>english?en:zh, all10=q=>Array.from(document.querySelectorAll(q));
 const reduced10=()=>typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-const wallTitles10=[['直條','Vertical'],['橫條','Horizontal'],['波浪','Waves'],['凹點','Dimples'],['絨毛','Fuzzy'],['素面','Plain']];
+const wallTitles10=[['直條','Vertical'],['橫條','Horizontal'],['波浪','Waves'],['凹點','Dimples'],['絨毛','Fuzzy'],['素面','Smooth']];
 const pieces10=[['盒身','Body'],['盒蓋','Lid'],['前扣','Latch'],['飾板','Tile']];
 const sizes10=[[105,90,36],[142,136,38],[180,180,60]];
 const tabs10=all10('[data-tab]'),page10=tabs10.map((_,i)=>$('page'+i));
@@ -2504,6 +2622,6 @@ function artSetup10(){
 }
 function ready10(){artSetup10();frameSetup11();exportSetup10();historySetup10();memorySetup10();$('view').classList.add('ready10');if(location.hash==='#fish'){chooseTab10(3);$('useFishOff').click()}
  else if(location.hash==='#art'){chooseTab10(3);$('fit').value='contain';$('enableTile10').click();renderArt();$('editor').scrollTop=0}}
-initLanguage();paints10();controls10();gestures10();tile();color(0);update();ready10();
+initLanguage();paints10();controls10();gestures10();tile();color(0);update();ready10();mwSetup();
 try{renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;new ResizeObserver(resize).observe(canvas);resize()}catch(e){say('err','請啟用瀏覽器的 WebGL 硬體加速後重試。','Enable WebGL hardware acceleration in your browser and try again.');console.error(e)}
 </script></body></html>
