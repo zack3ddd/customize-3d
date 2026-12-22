@@ -48,7 +48,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr) var(--side);height:calc(10
 .canvasBG,#stage,#lines10,.pins,.dimNotes{position:absolute;inset:0;display:block;width:100%;height:100%}
 .canvasBG{z-index:-2;background:radial-gradient(ellipse 65% 61% at 47% 42%,#fffdf8 0%,#f8f5ee 65%,#f1eee6 100%)}
 .canvasBG:after{content:"";position:absolute;inset:0;background-image:radial-gradient(#41524d28 .8px,transparent .98px);background-size:19px 19px;mask-image:radial-gradient(ellipse,#0000 26%,#000b 100%);opacity:.72}
-#stage{touch-action:none;cursor:grab;outline:none}#stage:active{cursor:grabbing}
+#stage{touch-action:none;cursor:grab;outline:none}#stage:active{cursor:grabbing}#stage.panning{cursor:move}
 .heading{position:absolute;top:clamp(25px,4.5vh,51px);left:clamp(26px,3.25vw,70px);pointer-events:none;user-select:none}
 .tag{font:600 11px/1.4 var(--mono);color:#a45536;letter-spacing:.16em;gap:10px}.tag i{height:2px;width:25px;background:#c36b46}.tag em{font-style:normal;opacity:.55}
 .stats{color:#65716b;font-size:13px;gap:10px}.dotsep{width:3px;height:3px;background:#8b9991;border-radius:50%}#measure{font:500 13px/1.5 var(--mono)}
@@ -337,7 +337,7 @@ html:lang(en) .lidControls button .ic{display:none}
 </style>
 <body>
 <header id="topstrip">
- <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B10.1</span></div>
+ <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B10.2</span></div>
  <div class="actions">
  <button id="undo10" class="ico" title="復原" aria-label="復原" disabled><svg class="ic undo" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 3 11l6 6M3 11h11a6 6 0 0 1 6 6v2"/></svg></button>
  <button id="redo10" class="ico" title="重做" aria-label="重做" disabled><svg class="ic redo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l6 6-6 6m6-6H10a6 6 0 0 0-6 6v2"/></svg></button>
@@ -374,7 +374,7 @@ html:lang(en) .lidControls button .ic{display:none}
    <nav><button id="closeB" class="active"><svg class="ic close" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2ZM2 11h20m-12 0v2h4v-2"/></svg><span>闔上</span></button><button id="openB"><svg class="ic open" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6ZM3 9l16-7 1.5 3.5L4.5 12m6 0v2h3v-2"/></svg><span>打開</span></button><button id="parts"><svg class="ic explode" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/></svg><span>拆件</span></button></nav>
    <label class="hingeTrack"><b>開蓋角度</b><input id="lidAngle" type="range" aria-label="開蓋角度" min="0" max="185" step="0.1" value="0"><output id="deg">0°</output></label>
   </div>
-  <div class="hint"><svg class="ic rotate" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7c-2.5 1.1-4 3-4 5 0 3.4 4.4 6 10 6s10-2.6 10-6c0-2.8-3-5-7.3-5.8L11 6m0 0 3-3m-3 3 3 3M11 15v6"/></svg><span>拖曳旋轉　·　滾輪縮放　·　點選零件編輯</span></div>
+  <div class="hint"><svg class="ic rotate" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7c-2.5 1.1-4 3-4 5 0 3.4 4.4 6 10 6s10-2.6 10-6c0-2.8-3-5-7.3-5.8L11 6m0 0 3-3m-3 3 3 3M11 15v6"/></svg><span>左鍵旋轉　·　中鍵平移　·　滾輪縮放　·　點選零件編輯</span></div>
   <button id="return10" class="btn secondary" hidden><svg class="ic shrink" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v6H3m12-6v6h6m0 6h-6v6m-6 0v-6H3"/></svg><span>回到全景</span></button>
  </article>
  <aside>
@@ -538,7 +538,7 @@ const region=(new URLSearchParams(location.search).get('country')||new URLSearch
 for(const pair of ['完整顯示・延伸邊緣|Fit · Extend edges','正方形|Square','飾板寬|Tile width','飾板高|Tile height','水平位置|Horizontal','垂直位置|Vertical','圖片縮放|Zoom','重設取景|Recenter'])translations.set(...pair.split('|'));
 translations.set('開蓋角度','Lid angle');for(const pair of ['飾板鬆緊|Tile fit','恢復原配合|Reset fit','凸點退讓量|Nub reduction','嵌合單邊加隙|Gap per side','兩項歸零即為原配合。只調整背面嵌合處與四個凸點，外框和盒蓋不變。|Zero keeps the original fit. Only the insert and four nubs change. The rim and lid stay the same.','↓ 只下載飾板 STL|↓ Download tile only · STL','正面朝下，可直接切片。圖片僅供預覽。|Face down for slicing. Artwork is preview-only.'])translations.set(...pair.split('|'));
 translations.set('← 緊一點','← Tighter');translations.set('鬆一點 →','Looser →');for(const pair of ['前扣兩側擴容|Expand beside the latch','查看內側|Look inside','盒身紋路|Wall texture','重設紋路|Reset texture','直條|Vertical','橫條|Horizontal','波浪|Waves','凹點|Dimples','絨毛|Fuzzy','素面|Plain','套用 B7|Use B7','直條，外凸 0.8 mm、內凹 0.4 mm|Vertical, raised 0.8 mm and recessed 0.4 mm','外凸|Raise','內凹|Depth','間距|Pitch','條寬|Width','擺幅|Sway','波長|Cycle','點距|Pitch','直徑|Size','抖動幅度|Offset','取樣點距|Spacing'])translations.set(...pair.split('|'));
-for(const [k,v] of Object.entries({"模型實驗室": "Model Lab", "復原": "Undo", "重做": "Redo", "恢復預設": "Reset all", "我的設計": "My designs", "匯出模型": "Export", "零件標記": "Part labels", "標示尺寸": "Show dimensions", "儲存預覽圖": "Save image", "放大檢視": "Focus view", "飾板": "Tile", "盒身紋路": "Wall texture", "前扣": "Latch", "盒蓋配色": "Lid color", "前扣兩側擴容": "Expand beside the latch", "復位視角": "Reset view", "拉近": "Zoom in", "拉遠": "Zoom out", "拖曳旋轉　·　滾輪縮放　·　點選零件編輯": "Drag to rotate · Scroll to zoom · Select a part to edit", "回到全景": "Full view", "自訂設定": "Customize", "紋路": "Texture", "尺寸": "Size", "配色": "Color", "細看紋路": "Inspect", "紋路調整": "Adjust texture", "重設": "Reset", "套用 B7 直條": "Use B7 ribs", "快速配色": "Quick colors", "盒子尺寸": "Box dimensions", "外尺寸與容量連動，兩欄都可以輸入。單位為 mm。": "Edit outside or inside dimensions in mm. Both update together.", "小型": "Small", "標準": "Standard", "加大": "Large", "配色組合": "Color sets", "零件配色": "Part colors", "點盒子選擇零件，再選顏色或輸入色碼。": "Select a part in the preview, then choose a color or enter a hex code.", "盒身": "Body", "盒蓋": "Lid", "飾板底色": "Tile base", "配色可存入設計和預覽圖。STL 與 SCAD 不含預覽色，請在切片時指定線材。": "Saved designs and pictures include your colors. Assign filament in the slicer for STL or SCAD.", "飾板圖案": "Tile design", "試用四色魚": "Try 4-color fish", "選用範例，或上傳純色圖案來分件。": "Choose the sample or upload a simple graphic.", "分色 3MF": "Color 3MF", "3MF 請用 Bambu Studio 開啟為專案。預設 H2C、0.4 mm 噴嘴、PLA。請核對機型與線材，再切片檢查細線。": "Open 3MF as a project in Bambu Studio. Defaults are H2C, 0.4 mm nozzle and PLA. Check printer, filaments and thin lines before printing.", "讀取 Blender 配色": "Load Blender colors", "怎麼用？": "How it works", "在 Blender 修改各材質的「基礎色」，保留材質名稱。匯出 Wavefront OBJ 並勾選材質，選取旁邊的 .mtl 檔即可套色。只讀取純色，不會改變模型形狀。": "Change each material’s Base Color in Blender. Keep the material names, export OBJ with materials and select its .mtl file here. Imports flat colors only. Geometry stays unchanged.", "進階配合與單件輸出": "Fit & tile export", "下載素面飾板 STL": "Blank tile STL", "正面朝下。素面 STL 不含分色圖案。": "Print face down. The blank STL has no inlay.", "目前使用一體式素蓋": "Plain lid selected", "開啟上方開關，可以加一片可拆換的飾板，調整大小、配色或匯出自己的分色圖案。": "Turn on the switch above to add a removable tile, set its size and color, or export a multicolor design.", "加上飾板": "Add tile", "比較": "Compare", "儲存設計": "Save design", "關閉": "Close", "設計名稱": "Design name", "儲存副本": "Save a copy", "載入設計檔": "Import design", "下載目前設計檔": "Save current file", "列印零件": "Print parts", "整組零件": "All parts", "可調模型": "Editable", "預估列印時間": "Estimated print time", "依基礎盒型估算，實際時間以切片結果為準。": "Based on the original shell. Check actual time in your slicer.", "STL 不含顏色。更改擴容後，盒蓋和盒身請一起匯出。": "STL files are uncolored. Export a matching base and lid after changing the front bays."}))translations.set(k,v);
+for(const [k,v] of Object.entries({"模型實驗室": "Model Lab", "復原": "Undo", "重做": "Redo", "恢復預設": "Reset all", "我的設計": "My designs", "匯出模型": "Export", "零件標記": "Part labels", "標示尺寸": "Show dimensions", "儲存預覽圖": "Save image", "放大檢視": "Focus view", "飾板": "Tile", "盒身紋路": "Wall texture", "前扣": "Latch", "盒蓋配色": "Lid color", "前扣兩側擴容": "Expand beside the latch", "復位視角": "Reset view", "拉近": "Zoom in", "拉遠": "Zoom out", "左鍵旋轉　·　中鍵平移　·　滾輪縮放　·　點選零件編輯": "Left drag to rotate · Middle drag to pan · Scroll to zoom · Click to edit", "回到全景": "Full view", "自訂設定": "Customize", "紋路": "Texture", "尺寸": "Size", "配色": "Color", "細看紋路": "Inspect", "紋路調整": "Adjust texture", "重設": "Reset", "套用 B7 直條": "Use B7 ribs", "快速配色": "Quick colors", "盒子尺寸": "Box dimensions", "外尺寸與容量連動，兩欄都可以輸入。單位為 mm。": "Edit outside or inside dimensions in mm. Both update together.", "小型": "Small", "標準": "Standard", "加大": "Large", "配色組合": "Color sets", "零件配色": "Part colors", "點盒子選擇零件，再選顏色或輸入色碼。": "Select a part in the preview, then choose a color or enter a hex code.", "盒身": "Body", "盒蓋": "Lid", "飾板底色": "Tile base", "配色可存入設計和預覽圖。STL 與 SCAD 不含預覽色，請在切片時指定線材。": "Saved designs and pictures include your colors. Assign filament in the slicer for STL or SCAD.", "飾板圖案": "Tile design", "試用四色魚": "Try 4-color fish", "選用範例，或上傳純色圖案來分件。": "Choose the sample or upload a simple graphic.", "分色 3MF": "Color 3MF", "3MF 請用 Bambu Studio 開啟為專案。預設 H2C、0.4 mm 噴嘴、PLA。請核對機型與線材，再切片檢查細線。": "Open 3MF as a project in Bambu Studio. Defaults are H2C, 0.4 mm nozzle and PLA. Check printer, filaments and thin lines before printing.", "讀取 Blender 配色": "Load Blender colors", "怎麼用？": "How it works", "在 Blender 修改各材質的「基礎色」，保留材質名稱。匯出 Wavefront OBJ 並勾選材質，選取旁邊的 .mtl 檔即可套色。只讀取純色，不會改變模型形狀。": "Change each material’s Base Color in Blender. Keep the material names, export OBJ with materials and select its .mtl file here. Imports flat colors only. Geometry stays unchanged.", "進階配合與單件輸出": "Fit & tile export", "下載素面飾板 STL": "Blank tile STL", "正面朝下。素面 STL 不含分色圖案。": "Print face down. The blank STL has no inlay.", "目前使用一體式素蓋": "Plain lid selected", "開啟上方開關，可以加一片可拆換的飾板，調整大小、配色或匯出自己的分色圖案。": "Turn on the switch above to add a removable tile, set its size and color, or export a multicolor design.", "加上飾板": "Add tile", "比較": "Compare", "儲存設計": "Save design", "關閉": "Close", "設計名稱": "Design name", "儲存副本": "Save a copy", "載入設計檔": "Import design", "下載目前設計檔": "Save current file", "列印零件": "Print parts", "整組零件": "All parts", "可調模型": "Editable", "預估列印時間": "Estimated print time", "依基礎盒型估算，實際時間以切片結果為準。": "Based on the original shell. Check actual time in your slicer.", "STL 不含顏色。更改擴容後，盒蓋和盒身請一起匯出。": "STL files are uncolored. Export a matching base and lid after changing the front bays."}))translations.set(k,v);
 for(const pair of ['圖片大小|Image size','圖片大小百分比|Image size in percent','常用比例|Scale presets','調整位置|Position','重設取景|Reset view'])translations.set(...pair.split('|'));
 function initLanguage(){
  const walk=document.createTreeWalker(document.documentElement,NodeFilter.SHOW_TEXT);
@@ -846,7 +846,7 @@ function renderArt(){
 }
 
 
-$('thumbBtn').onclick=()=>{pose(0);angle=0;elev=1.51;zoom=3;draw();if(innerWidth<921)$('view').scrollIntoView({block:'center',behavior:'smooth'})};
+$('thumbBtn').onclick=()=>{cancelDetail10();focusFront=false;frame12();pose(0);angle=0;elev=1.51;zoom=3;draw();if(innerWidth<921)$('view').scrollIntoView({block:'center',behavior:'smooth'})};
 $('count').onchange=()=>{artRemap10=[];renderArt()};$('pick').onclick=()=>$('upload').click();
 $('restore').onclick=()=>{token++;centerArt();artRemap10=[];picture=fish;$('fit').value='cover';$('count').value=4;renderArt()};
 $('upload').onchange=async e=>{
@@ -902,6 +902,19 @@ function floorLimit(){
  }
  limit=lo;$('lidAngle').max=rnd(lo);
 }
+// View framing changes only on a view command. Lid motion never drives the camera.
+const pan12=new T.Vector3(),panAxis12=new T.Vector3();
+let frameLid12=0,frameSpread12=0,frameMeasure12=false;
+function frame12(lid=0,apart=0,ruler=false){
+ pan12.set(0,0,0);frameLid12=lid;frameSpread12=apart;frameMeasure12=ruler
+}
+function panView12(dx,dy){
+ if(!renderer||!canvas.clientHeight)return;
+ const px=(camera.top-camera.bottom)/(canvas.clientHeight*camera.zoom);
+ pan12.addScaledVector(panAxis12.setFromMatrixColumn(camera.matrixWorld,0),-dx*px);
+ pan12.addScaledVector(panAxis12.setFromMatrixColumn(camera.matrixWorld,1),dy*px);
+ draw()
+}
 function draw(){
  if(!renderer)return;
  let [W,D,H]=dims,wide=canvas.clientWidth,high=canvas.clientHeight,aspect=wide/high,a=cl((progress-.23)/.77);
@@ -914,19 +927,21 @@ function draw(){
  pieces[3].o.position.copy(pieces[1].o.position);pieces[3].o.position.z+=spread*48;
  pieces[4].o.position.copy(pieces[1].o.position);shadow.scale.set(W*1.65,D*1.65,1);shadow.visible=floor.visible=elev>0;
  if(!wide||!high)return;
- let span=Math.max((Math.max(259,.93*(W+D))+60*spread+160*a)/aspect,Math.max(246,.62*(W+D)+H+25)+136*spread+128*Math.sin(a*Math.PI)+86*a)/zoom;
- if(measure10)span*=1.12;
+ const f=frameLid12,g=frameSpread12;
+ let span=Math.max((Math.max(259,.93*(W+D))+60*g+160*f)/aspect,Math.max(246,.62*(W+D)+H+25)+136*g+128*Math.sin(f*Math.PI)+86*f)/zoom;
+ if(frameMeasure12)span*=1.12;
  if(wide<570||high<440)span*=1.08;
- let target=new T.Vector3(0,68*a*a,H*.5+64*Math.sin(a*Math.PI)+spread*42+span*(wide<480?.012:.002));
+ let target=new T.Vector3(0,68*f*f,H*.5+64*Math.sin(f*Math.PI)+g*42+span*(wide<480?.012:.002));
  if(focusFront){
-  const f=a*a*(3-2*a),fit=Math.max((W+.4*D+16)/aspect,1.52*D+20)/zoom;
-  span+=(fit-span)*f;target.y+=(-D*.15-target.y)*f;target.z+=(H*.41-target.z)*f
+  span=Math.max((W+.4*D+16)/aspect,1.52*D+20)/zoom;
+  target.set(0,-D*.15,H*.41)
  }
  if(detail10){
   const t=detail10;
   span+=(Math.max(93,137/aspect)/zoom-span)*t;
   target.lerp(new T.Vector3(Math.min(W/2-15,latchSize()/2+10),-D/2+6,(H-9)/2+1),t)
  }
+ target.add(pan12);
  camera.position.set(Math.sin(angle)*Math.cos(elev),-Math.cos(angle)*Math.cos(elev),Math.sin(elev)).multiplyScalar(750).add(target);camera.lookAt(target);
  Object.assign(camera,{left:-span*aspect/2,right:span*aspect/2,top:span/2,bottom:-span/2});camera.updateProjectionMatrix();renderer.render(scene,camera);camera.updateMatrixWorld();drawOverlay10(W,D,H,wide,high)
 }
@@ -1152,7 +1167,7 @@ wallButtons.forEach((b,i)=>b.onclick=()=>{textureKind=i;update()});
 $('textureReset').onclick=()=>{styles9[textureKind]=fresh9(textureKind);update()};
 $('fromB7').onclick=()=>{textureKind=0;styles9[0]={...fresh9(0),ribOut:.8};update()};
 let focusFront=false;
-function lookAtFront(){cancelDetail10();
+function lookAtFront(){cancelDetail10();frame12();
  focusFront=true;angle=.32;elev=1.07;zoom=1;pose(1)
 }
 $('expandFront').onchange=()=>{update();if($('expandFront').checked&&mode===0)lookAtFront()};
@@ -1258,22 +1273,51 @@ limits.forEach(([lo,hi],i)=>{
  }
 });
 $('lidAngle').oninput=e=>{
- cancelAnimationFrame(raf);mode=-1;spread=0;
+ stopTween10();cancelAnimationFrame(raf);mode=-1;spread=0;
  let a=+e.target.value===+e.target.max?1:cl(+e.target.value/limit);
  progress=a===0?0:.23+.77*a;
  ['closeB','openB','parts'].forEach((id,i)=>$(id).classList.toggle('active',i===0?a===0:i===1&&a===1));draw();
 };
-function pose(m){if(m!==1)focusFront=false;mode=m;['closeB','openB','parts'].forEach((id,i)=>$(id).classList.toggle('active',m===i));cancelAnimationFrame(raf);
+function pose(m){stopTween10();mode=m;['closeB','openB','parts'].forEach((id,i)=>$(id).classList.toggle('active',m===i));cancelAnimationFrame(raf);
  function step(){let p=mode===1&&spread===0?1:0,s=mode===2&&progress===0?1:0;
  const go=(v,t)=>reduced10()||Math.abs(v-t)<.027?t:v+.027*Math.sign(t-v);
  progress=go(progress,p);spread=go(spread,s);draw();if(progress!==+(mode===1)||spread!==+(mode===2))raf=requestAnimationFrame(step)}
  step()}
-;['closeB','openB','parts'].forEach((id,i)=>$(id).onclick=()=>pose(i));
-$('home').onclick=()=>{focusFront=false;angle=.61;elev=.49;zoom=1;draw()};$('reset').onclick=()=>{dims=defaults.slice();resetAllTexture();$("expandFront").checked=false;zeroFit();manual=defaultLatch;tileRequest=[50,50];$('square').checked=true;centerArt();autoLatch.checked=false;$('tile').checked=false;artRemap10=[];picture=fish;token++;$('fit').value='cover';$('count').value=4;tile();color(0);pose(0);$('home').click();update()};
-let pointers=new Map(),dist=()=>{let [a,b]=pointers.values();return Math.hypot(a.x-b.x,a.y-b.y)},scale=v=>{zoom=Math.max(.55,Math.min(3,zoom*v));draw()};
-canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,e)};
-canvas.onpointermove=e=>{let a=pointers.get(e.pointerId);if(!a)return;let old=pointers.size===2?dist():0;pointers.set(e.pointerId,e);if(old)return scale(dist()/old);angle-=(e.x-a.x)*.009;elev=Math.max(-1.5,Math.min(1.54,elev+(e.y-a.y)*.009));draw()};
-canvas.onlostpointercapture=canvas.onpointercancel=canvas.onpointerup=e=>pointers.delete(e.pointerId);
+;['closeB','openB','parts'].forEach((id,i)=>$(id).onclick=()=>{
+ if(measure10)setMeasure10(false,true);
+ if(i===2){cancelDetail10();focusFront=false;frame12(0,1)}
+ pose(i)
+});
+$('reset').onclick=()=>{dims=defaults.slice();resetAllTexture();$("expandFront").checked=false;zeroFit();manual=defaultLatch;tileRequest=[50,50];$('square').checked=true;centerArt();autoLatch.checked=false;$('tile').checked=false;artRemap10=[];picture=fish;token++;$('fit').value='cover';$('count').value=4;tile();color(0);pose(0);center10();update()};
+const pointers=new Map();
+let panPointer12=null;
+function dist(){const [a,b]=pointers.values();return Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)}
+function scale(v){stopTween10();zoom=Math.max(.55,Math.min(3,zoom*v));draw()}
+function endPointer12(e){
+ pointers.delete(e.pointerId);
+ if(e.pointerId===panPointer12){panPointer12=null;canvas.classList.remove('panning')}
+}
+canvas.onpointerdown=e=>{
+ const middle=e.button===1&&e.pointerType!=='touch';
+ if(middle)e.preventDefault();
+ if(e.button!==0&&!middle||panPointer12!==null||middle&&pointers.size)return;
+ stopTween10();canvas.setPointerCapture(e.pointerId);
+ if(middle){panPointer12=e.pointerId;canvas.classList.add('panning')}
+ pointers.set(e.pointerId,e)
+};
+canvas.onpointermove=e=>{
+ const a=pointers.get(e.pointerId);if(!a)return;
+ const dx=e.clientX-a.clientX,dy=e.clientY-a.clientY,old=pointers.size===2?dist():0;
+ pointers.set(e.pointerId,e);
+ if(e.pointerId===panPointer12){
+  if(!(e.buttons&4)){endPointer12(e);drag10=false;draw();return}
+  e.preventDefault();panView12(dx,dy);return
+ }
+ if(pointers.size>1){if(old)scale(dist()/old);return}
+ angle-=dx*.009;elev=Math.max(-1.5,Math.min(1.54,elev+dy*.009));draw()
+};
+canvas.onlostpointercapture=canvas.onpointercancel=canvas.onpointerup=endPointer12;
+for(const event of ['mousedown','auxclick'])canvas.addEventListener(event,e=>{if(e.button===1)e.preventDefault()});
 canvas.onwheel=e=>{e.preventDefault();scale(Math.exp(-e.deltaY*.001))};
 function applyCode(){let c=$('code').value.trim(),n=c.length===12?4:3,v=[0,n,2*n].map(j=>+c.slice(j,j+n)/(n===4?10:1));if(!/^([0-9]{9}|[0-9]{12})$/.test(c)||v.some((x,i)=>x<limits[i][0]||x>limits[i][1])){say('msg','請輸入範圍內的 9 或 12 位尺寸代碼。','Enter a valid 9- or 12-digit size code within range.');return false}dims=v;update();return true}
 $('code').onkeydown=e=>{if(e.key==='Enter')applyCode()};$('code').onchange=applyCode;
@@ -1526,17 +1570,21 @@ const showMsg10=(s,d=2300)=>{
  toastTime10=setTimeout(()=>e.classList.remove('show'),d)
 };
 const press10=(el,val)=>el.setAttribute('aria-pressed',String(val));
-function center10(){
+function showReturn12(){
+ return !!(dest10||detail10||focusFront||zoom>1.6||pan12.lengthSq()>1e-8||frameSpread12>0&&mode!==2||Math.abs(cl((progress-.23)/.77)-frameLid12)>.055)
+}
+function center10(current=false){
+ frame12(current?cl((progress-.23)/.77):0,current?spread:0,measure10);
  focusFront=false;stopTween10();dest10=detail10=0;angle=.65;elev=.5;zoom=1;detailLabel10();draw()
 }
 function stopTween10(){if(tween10)cancelAnimationFrame(tween10);tween10=0}
 function detailLabel10(){
  const on=dest10===1;
- press10($('macro10'),on);$('return10').hidden=!(on||focusFront||zoom>1.6);
+ press10($('macro10'),on);$('return10').hidden=!showReturn12();
  say('macroLabel',on?'回到全景':'細看紋路',on?'Full view':'Inspect')
 }
 function viewTo10(on){
- stopTween10();if(on&&progress+spread>0)pose(0);focusFront=false;
+ stopTween10();if(on&&progress+spread>0)pose(0);focusFront=false;frame12(on?0:cl((progress-.23)/.77),on?0:spread);
  dest10=+on;detailLabel10();
  const start=performance.now(),a0=angle,b0=elev,z0=zoom,f0=detail10;
  const da=Math.atan2(Math.sin((on?.54:.65)-a0),Math.cos((on?.54:.65)-a0));
@@ -1549,15 +1597,17 @@ function viewTo10(on){
 }
 function cancelDetail10(){if(tween10||dest10||detail10){stopTween10();detail10=dest10=0;angle=.65;elev=.5;zoom=1}detailLabel10()}
 function resetPose10(){
- if(focusFront||zoom>1.6){center10();return}viewTo10(false)
+ if(!detail10||focusFront||zoom>1.6||pan12.lengthSq()>1e-8){center10(true);return}viewTo10(false)
 }
 function toggleWide10(b){
  big10=!!b;document.body.classList.toggle('focusView',big10);
  press10($('wide10'),big10);resize()
 }
-function setMeasure10(b){
+function setMeasure10(b,keepFrame=false){
+ if(!b&&!keepFrame&&measure10)frameMeasure12=false;
  if(b){
-  if(detail10||focusFront||zoom>1.3)center10();
+  if(detail10||focusFront||zoom>1.3||pan12.lengthSq()>1e-8)center10();
+  frame12(0,0,true);
   if(progress||spread||mode!==0)pose(0);
  }
  measure10=!!b;press10($('ruler10'),measure10);press10($('showDims'),measure10);press10($('mark10'),!measure10&&markers10);draw()
@@ -1610,18 +1660,17 @@ function controls10(){
  $('mark10').onclick=()=>{markers10=measure10||!markers10;setMeasure10(false)};
  $('wide10').onclick=()=>toggleWide10(!big10);
  $('macro10').onclick=()=>{if(measure10)setMeasure10(false);viewTo10(!dest10)};
- $('home').onclick=center10;$('return10').onclick=resetPose10;
+ $('home').onclick=()=>center10(true);$('return10').onclick=resetPose10;
  $('zoomIn').onclick=()=>scale(1.18);$('zoomOut').onclick=()=>scale(1/1.18);
  $('viewPockets').onclick=()=>{setMeasure10(false);lookAtFront()};
- $('expandFront').onchange=()=>{if(measure10)setMeasure10(false);update();if($('expandFront').checked&&progress===0&&spread===0)lookAtFront()};
+ $('expandFront').onchange=()=>{if(measure10)setMeasure10(false,true);update();if($('expandFront').checked&&progress===0&&spread===0)pose(1)};
  $('tile').onchange=()=>{tile();update()};$('enableTile10').onclick=()=>{$('tile').click();if(mode!==0)pose(0)};
- $('lidAngle').addEventListener('input',()=>{if(measure10)setMeasure10(false);cancelDetail10();draw()});
+ $('lidAngle').addEventListener('input',()=>{if(measure10)setMeasure10(false,true)});
  $('camera10').onclick=()=>takeShot10();
- for(const id of ['closeB','openB','parts'])$(id).addEventListener('click',()=>{if(measure10)setMeasure10(false);focusFront=false;cancelDetail10();draw()});
  $('language').addEventListener('change',()=>{reflect10();draw()});
  window.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&!document.querySelector('dialog[open]')){
-   if(big10)toggleWide10(false);else if(detail10||focusFront||zoom>1.6)resetPose10();else if(measure10)setMeasure10(false)
+   if(big10)toggleWide10(false);else if(showReturn12())resetPose10();else if(measure10)setMeasure10(false)
   }
  });
  window.addEventListener('resize',resize);
@@ -1682,7 +1731,7 @@ function drawOverlay10(W,D,H,w,h){
   }
  }
  annotation10.innerHTML=shapes.join('');
- $('return10').hidden=!(dest10||focusFront||zoom>1.6);
+ $('return10').hidden=!showReturn12();
 }
 function pickPiece10(x,y){
  const b=canvas.getBoundingClientRect();if(!b.width||!b.height||!renderer)return;
@@ -1695,17 +1744,22 @@ function pickPiece10(x,y){
 function gestures10(){
  let touch=null;
  canvas.addEventListener('pointerdown',e=>{
+  if(!pointers.has(e.pointerId))return;
   if(!e.isPrimary||e.button!==0){touch=null;drag10=true;return}
   stopTween10();touch=[e.pointerId,e.clientX,e.clientY]
  });
  canvas.addEventListener('pointermove',e=>{if(touch&&Math.hypot(e.clientX-touch[1],e.clientY-touch[2])>5){touch=null;drag10=true}},true);
  canvas.addEventListener('pointerup',e=>{
-  const tap=touch&&touch[0]===e.pointerId&&Math.hypot(e.clientX-touch[1],e.clientY-touch[2])<=5;
-  touch=null;drag10=false;draw();if(tap)pickPiece10(e.clientX,e.clientY)
+  const tap=e.button===0&&touch&&touch[0]===e.pointerId&&Math.hypot(e.clientX-touch[1],e.clientY-touch[2])<=5;
+  touch=null;drag10=pointers.size>0;draw();if(tap)pickPiece10(e.clientX,e.clientY)
  });
  canvas.addEventListener('pointercancel',()=>{touch=null;drag10=false;draw()});
  canvas.addEventListener('lostpointercapture',()=>{touch=null;if(drag10){drag10=false;draw()}});
- canvas.addEventListener('wheel',stopTween10,{passive:true})
+ window.addEventListener('blur',()=>{
+  if(!pointers.size&&!drag10)return;
+  for(const id of pointers.keys())if(canvas.hasPointerCapture(id))canvas.releasePointerCapture(id);
+  pointers.clear();panPointer12=null;canvas.classList.remove('panning');touch=null;drag10=false;draw()
+ })
 }
 
 const clone10=o=>JSON.parse(JSON.stringify(o));
