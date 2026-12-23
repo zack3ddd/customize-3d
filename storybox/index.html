@@ -361,10 +361,116 @@ html:lang(en) .lidControls button .ic{display:none}
 @media(max-width:390px){#mwBridge .mwInside{padding-left:10px;padding-right:10px}#mwBridge .mwLine button{padding:0 9px}#mwBridge .mwLine svg{display:none}#mwPaste{font-size:12px}#mwBridge .mwCurrent{letter-spacing:0}}
 @media(pointer:coarse){#mwBridge .mwLine button,#mwPaste{min-height:42px}}
 
+/* Whole project and tile-only export */
+#split105{display:flex;margin-left:9px;flex-shrink:0}
+#split105 #full105{margin:0;border-radius:12px 0 0 12px;padding:0 14px}
+#topstrip .actions #split105 #export10{border-radius:0 12px 12px 0;padding:0;margin:0;width:38px;border-left:1px solid #ffffff45;align-self:stretch;height:auto}
+#topstrip #export10 .ic{display:block;width:16px}
+#full105 :is(.mid105,.tiny105){display:none}
+#split105 button:focus-visible{position:relative;z-index:1}
+.guide105,.artExport105{border-radius:15px;padding:14px 16px;background:#f0f6f3}
+.guide105{margin:19px 0 16px}
+#artIntro105{margin-bottom:0;padding:12px 14px}
+#artIntro105 .row{gap:6px;flex-wrap:wrap;font-size:14px}
+#artIntro105 .note,.guide105 .note,.artExport105 .note,#mwBridge .bridge105 .note{margin:4px 0 0;color:#46605a;line-height:1.6}
+#artRoute105{margin:0 0 10px;color:#48635c}
+#mwBridge .bridge105{border-top:1px solid #cbded5;margin-top:9px;padding-top:6px}
+#mwBridge .link105,#page0 .link105{display:inline-flex;gap:4px;font-size:13px;padding:3px 0;min-height:26px;white-space:nowrap;color:var(--accent)}
+.link105 .ic{width:16px;height:16px}
+#mwBridge .link105{margin-top:6px}
+#frameNote105{margin:4px 0 0;color:#536562;line-height:1.55}
+#artFull105,#modalFull105{width:100%;margin:12px 0 5px}
+#partsBox10 .artExport105{margin-top:13px;padding:11px 13px 13px}
+#partsBox10 .pairExport{gap:7px;margin:3px 0 11px}
+#partsBox10 .pairExport button{font-size:13px;padding-inline:6px;gap:5px}
+#partsBox10 .pairExport .ic{width:16px}
+#partsBox10 .artExport105 .note+.note{margin-top:0}
+#artSpec105{margin-top:12px}
+#wholeGuide105{margin:10px 0 19px}
+#result105{width:min(494px,calc(100% - 24px));overscroll-behavior:contain}
+#result105 .dialogBody{padding-top:14px}
+#result105 .data105{font-size:12px;color:#526861;line-height:1.5;flex-wrap:wrap;gap:4px}
+#result105 .data105 b{letter-spacing:.08em;color:var(--moss);font-size:11px}
+#result105 .data105 b span{color:#c35e34}
+#progress105{display:flex;align-items:center;gap:12px;padding:18px 0 0}
+#progress105 b{font:600 12px var(--mono);color:var(--moss);min-width:36px}
+#bar105{width:100%;height:7px;accent-color:var(--accent);border-radius:20px;overflow:hidden;border:0;background:#e8eee8}
+#bar105::-webkit-progress-value{background:var(--accent);border-radius:20px}
+#bar105::-webkit-progress-bar{background:#e8eee8}
+#warning105,#fuzzy105{color:#8b4727;background:#fbf0e6;padding:12px;margin-top:13px;border-radius:12px;line-height:1.65}
+#plates105{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:13px 0 18px}
+#plates105 figure{display:flex;flex-direction:column;position:relative;margin:0;padding:5px 4px 11px;border-radius:13px;background:#f5f3ed;min-width:0;align-items:center}
+#plates105 img{display:block;width:96%;aspect-ratio:1;margin-bottom:-3px;object-fit:contain}
+#plates105 figure span{position:absolute;font:600 11px var(--mono);left:9px;top:9px;color:#356357;letter-spacing:.08em}
+#plates105 figcaption{font-weight:650;line-height:1.4;font-size:13px;text-align:center;padding:1px}
+#plates105 img[hidden]+figcaption{padding-top:28px}
+#artCheck105{display:flex;gap:13px;align-items:center;background:#eaf4f0;padding:13px 14px;border-radius:13px;margin:-4px 0 16px;font-size:13px;color:#174e41;line-height:1.55}
+#face105{display:block;object-fit:fill;border-radius:10%;flex:none}
+#artCheck105 p{color:#3c6059;margin-top:4px}
+#result105 .how105{font-size:13px;line-height:1.65;margin:5px 0;color:#3c544f}
+#result105 .profile105{font-size:12px;color:#55635f;margin:5px 0}
+#slots105{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0 5px}
+#slots105 span{display:inline-flex;padding:3px 8px 3px 4px;align-items:center;gap:5px;border-radius:99px;border:1px solid var(--hair);font:600 12px var(--mono)}
+#slots105 i{width:19px;height:19px;border-radius:50%;box-shadow:inset 0 0 0 1px #193e3621}
+.end105{margin-top:19px;justify-content:flex-end}
+@media(max-width:1000px){#full105 .long105{display:none}#full105 .mid105{display:inline}}
+@media(max-width:700px){
+ #split105{margin-left:4px}#split105 #full105{gap:4px;padding:0 9px;border-radius:10px 0 0 10px;font-size:12.5px}
+ #topstrip .actions #split105 #export10{width:32px;border-radius:0 10px 10px 0}
+ #split105 #full105 .ic{width:15px}
+}
+@media(max-width:469px){
+ #split105 #full105 .ic{display:none}#split105 #full105{padding:0 8px}
+ #plates105{gap:6px}#plates105 figcaption{font-size:12px}
+ #plates105 figure span{font-size:10px;left:7px;top:6px}
+ #plates105 img{margin:6px 0 0}
+ #artCheck105{gap:10px;padding:11px}
+ #partsBox10 .pairExport .ic{display:none}
+}
+@media(max-width:421px){
+ #full105 .mid105{display:none}#full105 .tiny105{display:block;font-size:11.5px;line-height:1.15;white-space:normal;width:36px;letter-spacing:0}
+ #split105 #full105{padding:0 10px}
+ #result105 .dialogTitle h2{font-size:17px}
+}
+@media(max-width:360px){
+ #topstrip .brand>b{display:none}#topstrip .brand>svg{height:30px;width:30px}
+ #result105 .dialogBody{padding:13px}
+ #partsBox10 .pairExport button{font-size:12px}
+}
+@media(min-width:611px) and (max-width:700px){
+ #library span{display:none}.actions #library{padding:0;width:36px;border:0}
+}
+@media(max-width:384px){
+ #topstrip .brand b{font-size:16px}
+ #split105 #full105{padding:0 7px}
+ #topstrip .actions #split105 #export10{width:30px}
+}
+@media(max-width:373px){
+ #topstrip .brand b{display:none}
+}
+@media(max-width:456px){
+ #print10 .unitLabel{white-space:nowrap;font-size:11px}
+ #print10 .subRow{gap:5px;flex-wrap:wrap}
+}
+#mwStatus+.note{padding-top:6px}
+#artRoute105{margin-top:-4px}
+#partsBox10 #partResult10:not(:empty){background:#fff;border:1px solid #cfdfd2;border-radius:11px;padding:9px 12px;font-weight:600;margin-top:9px}
+dialog#result105 .how105#fuzzy105{color:#7e4328}
+
+@media(max-width:421px){
+ html:lang(en) #full105 .tiny105{width:46px}
+ html:lang(en) #split105 #full105{padding-inline:5px}
+}
+@media(max-width:410px){
+ #topstrip .brand{gap:5px}
+ #topstrip .brand b{font-size:17px}
+ #topstrip{padding-inline:8px}
+}
+
 </style>
 <body>
 <header id="topstrip">
- <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B10.4</span></div>
+ <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B10.5</span></div>
  <div class="actions">
  <button id="undo10" class="ico" title="復原" aria-label="復原" disabled><svg class="ic undo" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 3 11l6 6M3 11h11a6 6 0 0 1 6 6v2"/></svg></button>
  <button id="redo10" class="ico" title="重做" aria-label="重做" disabled><svg class="ic redo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l6 6-6 6m6-6H10a6 6 0 0 0-6 6v2"/></svg></button>
@@ -372,7 +478,9 @@ html:lang(en) .lidControls button .ic{display:none}
  <span class="vertical"></span>
  <label id="langWrap"><svg class="ic lang" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 12a9.4 9.4 0 1 1-18.8 0 9.4 9.4 0 1 1 18.8 0ZM3 12h18M12 2.6c-5.4 4.3-5.4 14.5 0 18.8 5.4-4.3 5.4-14.5 0-18.8Z"/></svg><select id="language" aria-label="語言"><option value="auto">自動 · 繁中</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="en" lang="en">English</option></select></label>
  <button class="btn secondary" id="library" title="我的設計" aria-label="我的設計"><svg class="ic folder" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 6a2 2 0 0 1 2-2h5l2.5 3h7.5a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2V6zM3 10h18"/></svg><span>我的設計</span></button>
- <button class="btn primary" id="export10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>匯出模型</span></button>
+ <div id="split105">
+ <button type="button" id="full105" class="btn primary whole105" title="下載三盤 3MF" aria-label="下載三盤 3MF"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span class="long105">下載三盤 3MF</span><span class="mid105">三盤 3MF</span><span class="tiny105">三盤 3MF</span></button>
+ <button class="btn primary" id="export10" title="更多匯出選項" aria-label="更多匯出選項" aria-haspopup="dialog" aria-controls="print10"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></div>
  </div>
 </header>
 <main>
@@ -423,6 +531,7 @@ html:lang(en) .lidControls button .ic{display:none}
     <hr>
     <div class="row subRow"><h3>快速配色</h3><button class="reset" id="showColors"><span id="quickName"></span><svg class="ic next" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
     <div id="quickColors" class="swatches"></div>
+    <div class="guide105" id="artIntro105"><div class="row"><b>想在盒蓋上加圖案？</b><button class="reset link105" id="goArt105"><span>前往飾板</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div><p class="note">到「飾板」上傳圖片或試用四色魚，調好後直接下載三盤 3MF。</p></div>
    </section>
    <section id="page1" role="tabpanel" aria-labelledby="t1" hidden>
     <div class="row titleRow"><h2>盒子尺寸</h2><button class="utility" id="showDims" aria-pressed="false"><svg class="ic ruler" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 15 13-13 7 7L9 22zM12 5l3 3M9 8l2 2M6 11l3 3"/></svg><span>標示尺寸</span></button></div>
@@ -431,10 +540,12 @@ html:lang(en) .lidControls button .ic{display:none}
     <details id="mwBridge">
      <summary><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 13.5a4.5 4.5 0 0 0 6.5 0l4-4a4.6 4.6 0 0 0-6.5-6.5l-2.4 2.4M14.5 10.5a4.5 4.5 0 0 0-6.5 0l-4 4A4.6 4.6 0 0 0 10.5 21l2.4-2.4"/></svg><span>MakerWorld 設定碼</span></summary>
      <div class="mwInside">
-      <p class="note">把設定碼貼到 MW 的 BoxCode，就能沿用盒身、前扣、紋路和飾板設定。圖片和配色留在網頁。</p>
+      <p class="note">將這組碼貼到 MakerWorld 的 BoxCode。從 MakerWorld 回來，貼上設定碼再按「套用」。</p>
       <div class="mwLine"><code id="mwCurrent" class="mwCurrent" dir="ltr"></code><button id="mwCopy" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5v-.5A1.5 1.5 0 0 0 13.5 3h-9A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H5"/></svg><span>複製設定碼</span></button></div>
       <div class="mwLine"><input type="text" id="mwPaste" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="96" aria-label="貼上 BoxCode 或尺寸代碼" aria-describedby="mwStatus" dir="ltr"><button id="mwApply" type="button">套用</button></div>
       <output id="mwStatus" role="status" aria-live="polite"></output>
+      <p class="note">設定碼會帶入尺寸、前扣、擴容、紋路和飾板規格。圖片和配色請用「儲存設計」保留。</p>
+      <div class="bridge105"><p class="note">這款盒子的 MakerWorld 版可選素蓋或空白飾板。想印圖案，請在網頁開啟飾板、上傳圖片，再下載三盤 3MF。</p><button class="reset link105" id="mwArt105"><span>前往飾板</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
      </div>
     </details>
     <div class="cols"><small>方向</small><b>盒身外尺寸</b><b>容量內尺寸</b></div><div id="fields"></div><div class="note"><div id="inside"></div>內寬深量下盒直壁，高度量合蓋中央淨空。圓角處較窄，外尺寸不含外凸紋路與後鉸鏈。<div id="hingeInfo"></div></div><hr><div id="pocketPanel"><label class="row toggle"><b>前扣兩側擴容</b><input type="checkbox" role="switch" id="expandFront" autocomplete="off"></label>
@@ -449,11 +560,11 @@ html:lang(en) .lidControls button .ic{display:none}
     <div class="note">點盒子選擇零件，再選顏色或輸入色碼。</div>
     <div id="paintParts"><div id="paint0" class="paintRow"><label class="colorPick"><input type="color" aria-label="盒身" id="paintValue0"></label><button data-paint="0">盒身</button><input type="text" id="hex0" class="hex" maxlength="7" spellcheck="false" aria-label="盒身 HEX"></div><div id="paint1" class="paintRow"><label class="colorPick"><input type="color" aria-label="盒蓋" id="paintValue1"></label><button data-paint="1">盒蓋</button><input type="text" id="hex1" class="hex" maxlength="7" spellcheck="false" aria-label="盒蓋 HEX"></div><div id="paint2" class="paintRow"><label class="colorPick"><input type="color" aria-label="前扣" id="paintValue2"></label><button data-paint="2">前扣</button><input type="text" id="hex2" class="hex" maxlength="7" spellcheck="false" aria-label="前扣 HEX"></div><div id="paint3" class="paintRow"><label class="colorPick"><input type="color" aria-label="飾板底色" id="paintValue3"></label><button data-paint="3">飾板底色</button><input type="text" id="hex3" class="hex" maxlength="7" spellcheck="false" aria-label="飾板底色 HEX"></div></div>
     <div id="paintChips"></div>
-    <div class="note paper">配色可存入設計和預覽圖。STL 與 SCAD 不含預覽色，請在切片時指定線材。</div>
+    <div class="note paper"><p>預覽配色可儲存為設計。三盤 3MF 保留圖案分色，盒身、盒蓋和前扣共用「線材 1」，可在 Bambu Studio 分別換色。</p><p class="note">STL 與 SCAD 不含預覽色，請在切片時指定線材。</p></div>
    </section>
    <section id="page3" role="tabpanel" aria-labelledby="t3" hidden>
     <label class="row toggle tileTitle"><b>中央飾板</b><span class="flex"><small id="tileState">有飾板</small><input role="switch" type="checkbox" id="tile" autocomplete="off"></span></label><div id="art"><div id="tileDims"><div class="row"><label class="flex"><input type="checkbox" id="square" checked>正方形</label><b id="tileSize"></b></div><div id="tileFirst"><div class="row"><label for="tileNum0">飾板寬</label><input class="tileSlide" type="range" id="tileRange0" aria-label="飾板寬" min="42" max="80" step="0.1"><input class="num" style="width:65px" id="tileNum0" type="number" min="42" max="80" step="0.1"></div></div><div id="tileSecond"><div class="row"><label for="tileNum1">飾板高</label><input class="tileSlide" type="range" id="tileRange1" aria-label="飾板高" min="30" max="80" step="0.1"><input class="num" style="width:65px" id="tileNum1" type="number" min="30" max="80" step="0.1"></div></div><div class="note" id="tileNote"></div>
-</div><div class="row artHead"><h3>飾板圖案</h3><button class="reset fishBtn" id="useFish10"><i class="fishMark"></i>試用四色魚</button></div><div class="flex artcard"><button id="thumbBtn" title="放大看飾板" aria-label="放大看飾板"><canvas width="480" height="480" id="thumb"></canvas></button><div style="flex:1"><div class="row"><button class="btn secondary" id="pick">上傳圖片</button><button class="reset" id="restore">清除圖片</button></div><input type="file" id="upload" hidden accept="image/png,image/jpeg,image/webp"><div class="row"><select id="count" aria-label="圖片色數"><option value="2" >2 色</option><option value="3" >3 色</option><option value="4" selected>4 色</option><option value="5" >5 色</option><option value="6" >6 色</option><option value="7" >7 色</option><option value="8" >8 色</option></select><span id="inlayLabel"></span></div></div></div><div id="chips" class="flex"></div><label id="imageFitRow" class="row" style="margin-top:10px">圖片範圍<select id="fit"><option value="cover">滿版裁切</option><option value="contain">完整顯示・補底色</option><option value="extend">完整顯示・延伸邊緣</option></select></label><div id="framing">
+</div><div class="row artHead"><h3>飾板圖案</h3><button class="reset fishBtn" id="useFish10"><i class="fishMark"></i>試用四色魚</button></div><p id="artRoute105" class="note">這款盒子的 MakerWorld 版只附空白飾板。圖片在網頁分色，下載三盤 3MF 就能一起帶走。</p><div class="flex artcard"><button id="thumbBtn" title="放大看飾板" aria-label="放大看飾板"><canvas width="480" height="480" id="thumb"></canvas></button><div style="flex:1"><div class="row"><button class="btn secondary" id="pick">上傳圖片</button><button class="reset" id="restore">清除圖片</button></div><input type="file" id="upload" hidden accept="image/png,image/jpeg,image/webp"><div class="row"><select id="count" aria-label="圖片色數"><option value="2" >2 色</option><option value="3" >3 色</option><option value="4" selected>4 色</option><option value="5" >5 色</option><option value="6" >6 色</option><option value="7" >7 色</option><option value="8" >8 色</option></select><span id="inlayLabel"></span></div></div></div><div id="chips" class="flex"></div><label id="imageFitRow" class="row" style="margin-top:10px">圖片範圍<select id="fit"><option value="cover">滿版裁切</option><option value="contain">完整顯示・補底色</option><option value="extend">完整顯示・延伸邊緣</option></select></label><div id="framing">
  <div id="zoomRow">
   <label for="artZoom">圖片大小</label>
   <input type="range" id="artZoom" min="10" max="300" step="1" value="100" aria-label="圖片大小">
@@ -463,16 +574,21 @@ html:lang(en) .lidControls button .ic{display:none}
   <button type="button" data-scale11="50">50%</button><button type="button" data-scale11="75">75%</button><button type="button" data-scale11="100">100%</button><button type="button" data-scale11="125">125%</button>
  </div>
  <div class="row frameFooter11"><div><small id="artInfo"></small><small id="crop11" hidden></small></div><button class="reset" id="centerArt">重設取景</button></div>
+  <div id="frameNote105" class="note"></div>
  <details id="shift11"><summary>調整位置</summary>
   <div id="panX"><label class="row">水平位置<input type="range" id="offsetX" min="0" max="100" value="50"></label></div>
   <div id="panY"><label class="row">垂直位置<input type="range" id="offsetY" min="0" max="100" value="50"></label></div>
  </details>
 </div>
-<div id="artmsg" role="status" class="note">選用範例，或上傳純色圖案來分件。</div><div id="partsBox10" hidden><div class="pairExport">
-<button class="btn primary" id="artMf10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>分色 3MF</span></button><button class="btn secondary" id="artObj10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>Blender OBJ</span></button></div>
-<div class="note">3MF 請用 Bambu Studio 開啟為專案。預設 H2C、0.4 mm 噴嘴、PLA。請核對機型與線材，再切片檢查細線。</div><div class="blenderReturn"><button class="reset" id="readMtl10"><svg class="ic up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>讀取 Blender 配色</span><b>MTL</b></button><input type="file" id="mtlFile10" accept=".mtl" hidden>
+<div id="artmsg" role="status" class="note">選用範例，或上傳純色圖案來分件。</div><div id="partsBox10" hidden>
+<div class="artExport105"><p class="note">整盒和圖案一起下載。想先看細線和顏色，可以只印飾板。</p>
+<button type="button" class="btn primary whole105" id="artFull105"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>下載三盤 3MF</span></button>
+<div class="pairExport">
+<button class="btn secondary" id="artMf10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>只印飾板 3MF</span></button><button class="btn secondary" id="artObj10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>Blender OBJ</span></button></div>
+<div class="note">整盒看第三盤，單片看第一盤。圖案朝下，切片後請看第一層。</div><div id="partResult10" role="status" class="note"></div></div>
+<div class="note" id="artSpec105">圖案依色票分件。盒身、盒蓋和前扣預設使用「線材 1」（飾板底色），可在 Bambu Studio 分別換色。</div><div class="note">要保留圖片與配色，請另外儲存設計。</div><div class="blenderReturn"><button class="reset" id="readMtl10"><svg class="ic up" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V3m-5 5 5-5 5 5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>讀取 Blender 配色</span><b>MTL</b></button><input type="file" id="mtlFile10" accept=".mtl" hidden>
 <details><summary>怎麼用？</summary><div class="note">在 Blender 修改各材質的「基礎色」，保留材質名稱。匯出 Wavefront OBJ 並勾選材質，選取旁邊的 .mtl 檔即可套色。只讀取純色，不會改變模型形狀。</div></details></div>
-<div id="partResult10" role="status" class="note"></div></div>
+</div>
 <details class="details10"><summary>進階配合與單件輸出</summary><div id="fitBox"><div class="row"><b>飾板鬆緊</b><button id="fitReset" class="reset">恢復原配合</button></div>
 <div class="row"><label for="nubFit">凸點退讓量</label><span class="fitDir" id="nubDir" aria-live="polite"></span><output id="nubVal"></output></div>
 <input type="range" id="nubFit" min="-0.05" max="0.15" step="0.025" value="0"><div class="fitEnds"><span>← 緊一點</span><span>鬆一點 →</span></div>
@@ -480,7 +596,7 @@ html:lang(en) .lidControls button .ic{display:none}
 <div class="row"><label for="bookFit">嵌合單邊加隙</label><span class="fitDir" id="bookDir" aria-live="polite"></span><output id="bookVal"></output></div>
 <input type="range" id="bookFit" min="0" max="0.2" step="0.05" value="0"><div class="fitEnds"><span>← 緊一點</span><span>鬆一點 →</span></div>
 <div class="note">兩項歸零即為原配合。只調整背面嵌合處與四個凸點，外框和盒蓋不變。</div>
-<button class="secondary" id="tileSTL">↓ 下載素面飾板 STL</button><div class="note">正面朝下。素面 STL 不含分色圖案。</div></div></details></div><div id="lidOff"><div class="lidBlank"><svg viewBox="0 0 276 155" aria-hidden="true"><path d="M26 85Q18 78 31 71L134 25Q142 21 153 26L248 69Q260 75 248 82L146 128Q136 132 126 128Z" fill="#e4d4ba"/><path d="M24 77v9q0 6 12 11l87 39q12 6 25 1l96-44q10-4 10-10V74l-117 51Z" fill="#c5ac87"/><path d="M26 80Q18 73 31 66L134 20Q142 16 153 21L248 64Q260 70 248 77L146 123Q136 127 126 123Z" fill="#fff6e1" stroke="#decaac"/><g stroke="#598b7e" stroke-width="1.5" stroke-dasharray="4 3"><path d="m97 68 46-21q3-1 6 0l36 17q3 2 0 4l-47 21q-3 1-6 0L97 72q-3-2 0-4Z" fill="#bfddd799"/></g></svg></div><h3>目前使用一體式素蓋</h3><p class="note">開啟上方開關，可以加一片可拆換的飾板，調整大小、配色或匯出自己的分色圖案。</p><button class="btn secondary" id="enableTile10"><svg class="ic plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> 加上飾板</button> <button class="btn secondary fishBtn" id="useFishOff"><i class="fishMark"></i>試用四色魚</button></div>
+<button class="secondary" id="tileSTL">↓ 下載素面飾板 STL</button><div class="note">正面朝下。素面 STL 不含分色圖案。</div></div></details></div><div id="lidOff"><div class="lidBlank"><svg viewBox="0 0 276 155" aria-hidden="true"><path d="M26 85Q18 78 31 71L134 25Q142 21 153 26L248 69Q260 75 248 82L146 128Q136 132 126 128Z" fill="#e4d4ba"/><path d="M24 77v9q0 6 12 11l87 39q12 6 25 1l96-44q10-4 10-10V74l-117 51Z" fill="#c5ac87"/><path d="M26 80Q18 73 31 66L134 20Q142 16 153 21L248 64Q260 70 248 77L146 123Q136 127 126 123Z" fill="#fff6e1" stroke="#decaac"/><g stroke="#598b7e" stroke-width="1.5" stroke-dasharray="4 3"><path d="m97 68 46-21q3-1 6 0l36 17q3 2 0 4l-47 21q-3 1-6 0L97 72q-3-2 0-4Z" fill="#bfddd799"/></g></svg></div><h3>目前使用一體式素蓋</h3><p class="note">這款盒子的 MakerWorld 版可選素蓋或空白飾板。想印圖案，請在網頁開啟飾板、上傳圖片，再下載三盤 3MF。</p><button class="btn secondary" id="enableTile10"><svg class="ic plus" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> 加上飾板</button> <button class="btn secondary fishBtn" id="useFishOff"><i class="fishMark"></i>試用四色魚</button></div>
    </section>
   </div>
   <div id="bottomBar">
@@ -503,13 +619,39 @@ html:lang(en) .lidControls button .ic{display:none}
  <div class="row dialogTitle"><h2 id="printTitle">匯出模型</h2><button class="ico" data-dismiss aria-label="關閉"><svg class="ic x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
  <div class="dialogBody">
   <div class="printSummary"><canvas id="printThumb" width="220" height="150"></canvas><div><b id="printType"></b><div id="printDims"></div><div id="printLatch"></div></div></div>
-  <div class="row subRow"><h3>列印零件</h3><span class="unitLabel" id="formatBadge">STL · mm</span></div>
+  <div id="wholeGuide105" class="guide105">
+   <h3>整盒一次下載</h3><p class="note" id="wholeSummary105"></p>
+   <button type="button" class="btn primary whole105" id="modalFull105"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>下載三盤 3MF</span></button><p class="note">在 Bambu Studio 開啟為專案，選擇自己的機型和線材，確認支撐後再切片。</p>
+  </div>
+  <div class="row subRow"><h3>單件與其他格式</h3><span class="unitLabel" id="formatBadge">STL · mm</span></div>
   <div id="stlParts"><button class="pieceFile" id="stl0" data-part="0"><i>01</i><b>盒身</b><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></button><button class="pieceFile" id="stl1" data-part="1"><i>02</i><b>盒蓋</b><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></button><button class="pieceFile" id="stl2" data-part="2"><i>03</i><b>前扣</b><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></button><button class="pieceFile" id="stl3" data-part="3"><i>04</i><b>飾板</b><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg></button></div>
   <div class="note" id="printNote"></div>
-  <div class="exportBtns"><button class="btn primary" id="bundle10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>整組零件</span><b>ZIP</b></button><button class="btn secondary" id="download"><svg class="ic file" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 13l-2 2 2 2m8-4 2 2-2 2M13 12l-2 6"/></svg><span>可調模型</span><b>SCAD</b></button></div>
+  <div class="exportBtns"><button class="btn secondary" id="bundle10"><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>整組零件</span><b>ZIP</b></button><button class="btn secondary" id="download"><svg class="ic file" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v5h5M8 13l-2 2 2 2m8-4 2 2-2 2M13 12l-2 6"/></svg><span>可調模型</span><b>SCAD</b></button></div>
   <div id="fileMsg" role="status" class="note"></div>
   <details class="details10"><summary>預估列印時間<b id="duration"></b></summary><div class="note">依基礎盒型估算，實際時間以切片結果為準。</div><div class="note" id="source"></div><details><summary>切片條件與分件時間</summary><div id="times"></div>H2C · 0.4 mm 噴嘴 · PLA Basic · 0.2 mm 層高 · 15% 填充 · 一般緊貼支撐。逐件比較模型列印時間，不含熱床準備、多色換料或清料。</details></details>
   <div class="note">STL 不含顏色。更改擴容後，盒蓋和盒身請一起匯出。</div>
+ </div>
+</dialog>
+<dialog id="result105" aria-labelledby="head105" aria-describedby="summary105">
+ <div class="row dialogTitle"><h2 id="head105" role="status"></h2><button class="ico" data-dismiss aria-label="關閉"><svg class="ic x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+ <div class="dialogBody">
+  <div class="row data105"><b>BAMBU STUDIO <span>·</span> 3MF</b><span id="summary105"></span></div>
+  <div id="progress105"><progress max="100" value="0" id="bar105" aria-label="正在準備三盤"></progress><b id="pc105"></b></div>
+  <div id="warning105" role="alert" hidden></div>
+  <div id="content105">
+   <div id="plates105"></div>
+   <div class="artCheck105" id="artCheck105" hidden><img id="face105" alt=""><div><b>圖案朝下，第三盤縮圖會看到飾板背面。切片後請看第一層。</b><p>每種顏色都是獨立色件，可以在 Bambu Studio 重新指定線材。</p></div></div>
+   <h3>切片前確認</h3><p class="how105">在 Bambu Studio 開啟為專案，選擇自己的機型和線材，確認支撐後再切片。</p>
+   <p class="profile105">H2C · 0.4 mm · PLA Basic · Textured PEI · 0.20 mm</p>
+   <p class="how105" id="support105"></p>
+   <div id="slots105"></div><p class="how105" id="shared105"></p>
+   <p class="how105" id="fuzzy105" hidden>絨毛已做進模型，請關閉切片軟體的「絨毛表面」。</p>
+  </div>
+  <div class="row end105">
+   <button class="btn secondary" id="close105" data-dismiss>取消</button>
+   <button class="btn primary" id="again105" hidden><svg class="ic down" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg><span>重新下載</span></button>
+   <button class="btn primary" id="fix105" hidden>檢查圖片</button>
+  </div>
  </div>
 </dialog>
 <div id="toast10" role="status" aria-live="polite"></div>
@@ -820,6 +962,7 @@ function viewBox11(){
  const px=Math.abs(sw-480)>.01,py=Math.abs(sh-480)>.01;
  $('panX').hidden=isFish||!px;$('panY').hidden=isFish||!py;
  $('shift11').hidden=isFish||!(px||py);
+  $('frameNote105').textContent=tr105($('shift11').hidden?14:13);
  for(const id of ['offsetX','offsetY','artZoom']){
   const el=$(id);el.style.setProperty('--x',100*(el.value-el.min)/(el.max-el.min)+'%')
  }
@@ -969,10 +1112,12 @@ $('count').onchange=()=>{artRemap10=[];renderArt()};$('pick').onclick=()=>$('upl
 $('restore').onclick=()=>{token++;centerArt();artRemap10=[];picture=fish;$('fit').value='cover';$('count').value=4;renderArt()};
 $('upload').onchange=async e=>{
  let f=e.target.files[0];if(!f)return;e.target.value='';let t=++token;
+ reading105=t;
  try{if(!/^image\/(png|jpeg|webp)$/.test(f.type)||f.size>25*1024*1024)throw Error();
  let bitmap=await createImageBitmap(f);if(t!==token){bitmap.close();return}
  let c=document.createElement('canvas'),scale=Math.min(1,1200/Math.max(bitmap.width,bitmap.height));c.width=Math.max(1,Math.round(bitmap.width*scale));c.height=Math.max(1,Math.round(bitmap.height*scale));c.getContext('2d').drawImage(bitmap,0,0,c.width,c.height);bitmap.close();picture=c;artRemap10=[];centerArt();renderArt();commit10();pose(0);if(innerWidth<921)$('view').scrollIntoView({block:'center',behavior:'smooth'})
  }catch{say('artmsg','請選擇 25 MB 以內的 PNG、JPG 或 WebP 圖片。','Choose a PNG, JPG or WebP image up to 25 MB.')}
+ finally{if(reading105===t)reading105=0}
 };
 const autoLatch=$('autoLatch'),lr=$('latchRange'),ln=$('latchNumber');
 const defaultLatch=+ln.defaultValue;
@@ -1931,7 +2076,7 @@ function syncCompare10(){
  const on=!!compareState10;press10($('compare10'),on);
  $('editor').inert=on;
  $('undo10').disabled=on||cursor10<=0;$('redo10').disabled=on||cursor10>=timeline10.length-1;
- for(const id of ['save10','reset','library','export10'])$(id).disabled=on;
+ for(const id of ['save10','reset','library','export10','full105'])$(id).disabled=on;
  $('compareLabel').textContent=on?tx('回到編輯','Back to edit'):tx('比較','Compare');
  $('compare10').title=tx('與下列設定比較','Compare with')+' · '+(refName10||tx('初始設計','Defaults'));
  $('compared10').hidden=!on;$('compared10').textContent=tx('比較中 · ','Viewing · ')+(refName10||tx('初始設計','Defaults'))
@@ -2370,14 +2515,16 @@ async function colorFiles10(){
  const p=cutColors10(lib,spec.source,spec.paths,spec.colors,spec.names,.60);
  if(!p.length)throw Error(tx('沒有可輸出的色區','No printable regions'));
  const profile=await stock10(p.length);
+ if(new Set(p.map(v=>v.color.toUpperCase())).size<2)throw Error(tr105(36));
  const mf=threeMF10(p,profile,spec.thumb);
  return {parts:p,mf,name:spec.name+'-'+p.length+'Color',count:p.length}
 }
 let busy10=false;
 async function buildFiles10(what){
  if(busy10)return;
+ if(waitImage105())return;
  const msg=$('print10').open?$('fileMsg'):$('partResult10');
- const busyButtons=all10('.pieceFile,#bundle10,#artMf10,#artObj10,#tileSTL,#download');
+ const busyButtons=all10('.pieceFile,#bundle10,#artMf10,#artObj10,#tileSTL,#download,.whole105');
  busy10=true;busyButtons.forEach(b=>b.disabled=true);
  msg.textContent=tx('正在建立分件模型…','Building solids…');
  try{
@@ -2404,7 +2551,9 @@ async function buildFiles10(what){
    downloadBytes10(pair[1],pair[0],pair[0].endsWith('.3mf')?'model/3mf':pair[0].endsWith('.stl')?'model/stl':'application/zip')
   }
   msg.textContent=count?tx('已匯出 '+count+' 個獨立色件，分色深度 0.6 mm。','Exported '+count+' separate solids. Inlay depth 0.6 mm.'):tx('檔案已準備好。','File prepared.')
+  if(what===3&&art)msg.textContent=tr105(37)+' '+tr105(23);
  }catch(e){
+  if(e.message===tr105(36)){msg.textContent=tr105(36);return}
   console.error(e);msg.textContent=tx('分件未完成。請減少色數或改用輪廓更清楚的圖案。','Could not create solids. Try fewer colors or a simpler design.')+' '+String(e.message||'').slice(0,105)
  }finally{busy10=false;busyButtons.forEach(b=>b.disabled=false)}
 }
@@ -2418,9 +2567,10 @@ function openPrint10(){
  $('stl3').hidden=!tileOn;
  $('stl3').querySelector('b').textContent=tx('飾板','Tile')+(isArt?' 3MF':'');
  $('formatBadge').textContent=isArt?'STL + 3MF · mm':'STL · mm';
- $('printNote').textContent=(isArt?tx('彩色飾板以獨立 3MF 專案輸出。SCAD 只含素面飾板。','Inlaid tile exported as its own 3MF. SCAD contains a blank tile.'):tx('零件已轉至列印方向，可單獨下載或整組打包。','Each STL is oriented for printing. Download individual parts or the set.'))+(textureKind===4?tx(' 請關閉切片軟體的絨毛功能。',' Disable slicer fuzzy skin.'):'');
+ $('wholeSummary105').textContent=tr105(4)+' '+tr105(isArt?67:tileOn?41:42);
+ $('printNote').textContent=(isArt?tr105(21):tx('零件已轉至列印方向，可單獨下載或整組打包。','Each STL is oriented for printing. Download individual parts or the set.'))+(textureKind===4?tx(' 請關閉切片軟體的絨毛功能。',' Disable slicer fuzzy skin.'):'');
  const small=thumb10(220,150);$('printThumb').getContext('2d').drawImage(small,0,0);
- $('print10').showModal()
+ $('print10').showModal();$('print10').scrollTop=0
 }
 function exportSetup10(){
  $('export10').onclick=openPrint10;
@@ -2648,6 +2798,330 @@ function artSetup10(){
 }
 function ready10(){artSetup10();frameSetup11();exportSetup10();historySetup10();memorySetup10();$('view').classList.add('ready10');if(location.hash==='#fish'){chooseTab10(3);$('useFishOff').click()}
  else if(location.hash==='#art'){chooseTab10(3);$('fit').value='contain';$('enableTile10').click();renderArt();$('editor').scrollTop=0}}
-initLanguage();paints10();controls10();gestures10();tile();color(0);update();ready10();mwSetup();
+const strings105=[["下載三盤 3MF","Download 3-plate 3MF"],["三盤 3MF","3-plate 3MF"],["更多匯出選項","More export options"],["整盒一次下載","Download the whole box"],["三盤都已排好，開一個專案即可。","All three plates are arranged in one project."],["想在盒蓋上加圖案？","Want artwork on the lid?"],["到「飾板」上傳圖片或試用四色魚，調好後直接下載三盤 3MF。","Open Tile to upload an image or try the four-color fish, then download the 3-plate 3MF."],["前往飾板","Go to Tile"],["這款盒子的 MakerWorld 版可選素蓋或空白飾板。想印圖案，請在網頁開啟飾板、上傳圖片，再下載三盤 3MF。","On MakerWorld, this box offers a plain lid or a blank tile. To print artwork, enable the tile here, add an image and download the 3-plate 3MF."],["設定碼會帶入尺寸、前扣、擴容、紋路和飾板規格。圖片和配色請用「儲存設計」保留。","The code transfers dimensions, latch, expansion, texture and tile settings. Use Save design to keep your artwork and colors."],["將這組碼貼到 MakerWorld 的 BoxCode。從 MakerWorld 回來，貼上設定碼再按「套用」。","Paste this code into BoxCode on MakerWorld. Coming back? Paste a code below and select Apply."],["想先試印？","Want a test print?"],["只印飾板","Tile only"],["縮放只改圖案，飾板尺寸不變。若要移動圖案，展開「調整位置」。","Scaling changes only the image. The tile size stays the same. Expand Position to move it."],["縮放只改圖案，飾板尺寸不變。","Scaling changes only the image. The tile size stays the same."],["整盒和圖案一起下載。想先看細線和顏色，可以只印飾板。","Download the box and artwork together. To test fine details and colors, print just the tile."],["圖案面朝下。切片後，請看第一層的圖案和顏色。","The artwork faces down. After slicing, preview the first layer to check the image and colors."],["圖案朝下，第三盤縮圖會看到飾板背面。切片後請看第一層。","The artwork faces down. Plate 3 shows the back of the tile. After slicing, preview its first layer."],["只印飾板時，切片後請看第一盤的第一層。","For a tile-only test, preview the first layer of plate 1 after slicing."],["單件與其他格式","Individual parts and other formats"],["整組零件 ZIP","Parts ZIP"],["零件 ZIP 內的分色飾板需單獨開啟。SCAD 附空白飾板。","The tile 3MF in the parts ZIP opens separately. The SCAD file includes a blank tile."],["預覽配色可儲存為設計。三盤 3MF 保留圖案分色，盒身、盒蓋和前扣共用「線材 1」，可在 Bambu Studio 分別換色。","Use Save design to keep the preview colors. The 3MF preserves the artwork colors. Body, lid and latch use filament 1. Reassign them individually in Bambu Studio."],["在 Bambu Studio 開啟為專案，選擇自己的機型和線材，確認支撐後再切片。","Open as a project in Bambu Studio. Select your printer and filaments, then check supports before slicing."],["盒身、盒蓋和前扣預設共用「線材 1」，可分別換色。","Body, lid and latch share filament 1 by default. You can reassign them individually."],["已替盒身和飾板蓋開啟支撐。","Supports are enabled for the body and tile lid."],["已替盒身開啟支撐。","Supports are enabled for the body."],["盒身","Body"],["素蓋","Plain lid"],["飾板蓋","Tile lid"],["前扣","Latch"],["前扣＋空白飾板","Latch + blank tile"],["前扣＋分色飾板","Latch + multicolor tile"],["切片前確認","Before slicing"],["三盤已排好","Three plates ready"],["正在準備三盤","Preparing all three plates"],["目前只有一種顏色。請換色票、調整取景，或改用對比更清楚的圖片。","Only one color is visible. Change a swatch, adjust the crop or try an image with more contrast."],["試印飾板已準備好。圖案朝下，切片後請看第一盤的第一層。","Your test tile is ready. The artwork faces down. After slicing, preview the first layer of plate 1."],["要保留圖片與配色，請另外儲存設計。","Use Save design to keep your image and colors."],["飾板已排在第三盤。圖案面朝下。","The tile is on plate 3 with the artwork facing down."],["每種顏色都是獨立色件，可以在 Bambu Studio 重新指定線材。","Each color is a separate part. You can reassign filaments in Bambu Studio."],["不含圖案，第三盤有一片空白飾板。","Plate 3 includes a blank tile without artwork."],["目前是素蓋。想加圖片，請先開啟飾板。","This is a plain lid. Enable the tile to add an image."],["從 MakerWorld 接著做","Continue from MakerWorld"],["這款盒子的 MakerWorld 版只附空白飾板。圖片在網頁分色，下載三盤 3MF 就能一起帶走。","On MakerWorld, this box comes with a blank tile. Add artwork here and download the 3-plate 3MF to include it."],["圖案依色票分件。盒身、盒蓋和前扣預設使用「線材 1」（飾板底色），可在 Bambu Studio 分別換色。","Tile colors are separate parts. Body, lid and latch use filament 1 (the tile base color). Reassign them individually in Bambu Studio."],["留在這裡調圖","Edit artwork here"],["試印單片","Test the tile"],["已送出下載","Download started"],["製作中","Preparing"],["已取消","Canceled"],["關閉","Close"],["取消","Cancel"],["重新下載","Download again"],["無法建立三盤專案","Could not create the project"],["請稍候，正在讀取圖片。","Please wait while the image loads."],["請先檢查圖片，或清除圖片改用空白飾板。","Check your image or clear it to use a blank tile."],["請檢查尺寸或重新載入設計再試一次。","Check the dimensions or reload your design and try again."],["絨毛已做進模型，請關閉切片軟體的「絨毛表面」。","The texture is built in. Disable Fuzzy Skin in your slicer."],["圖片分色完成後，可從這裡下載整盒，也能只印飾板。","After setting the colors, download the full project here or test just the tile."],["單片試印也要在 Bambu Studio 開啟為專案。","Open the tile-only 3MF as a project in Bambu Studio too."],["確認選擇機型、線材和支撐設定後再切片。","Check your printer, filaments and supports before slicing."],["預設列印設定","Print profile"],["圖片和配色不包含在設定碼裡。","The code excludes images and colors."],["查看飾板","View tile"],["請先選擇不同的色票，或換張對比更清楚的圖片。","Choose distinct swatch colors or try an image with more contrast."],["檢查圖片","Check image"],["圖案朝下，切片後請看第三盤的第一層。","The artwork faces down. After slicing, preview the first layer of plate 3."],["已準備好下載","Ready to download"],["盒身、盒蓋和前扣預設使用飾板底色，可在 Bambu Studio 分別換色。","The body, lid and latch use the tile base color. Reassign them individually in Bambu Studio."],["STL 與 SCAD 不含預覽色，請在切片時指定線材。","STL and SCAD omit preview colors. Assign filaments in your slicer."],["只印飾板 3MF","Tile only · 3MF"],["已下載的單片檔請在 Bambu Studio 開啟為專案。","Open the tile-only file as a project in Bambu Studio."],["整盒看第三盤，單片看第一盤。圖案朝下，切片後請看第一層。","Check plate 3 for the full set or plate 1 for a tile test. The artwork faces down. Preview the first layer after slicing."],["你選的圖片會在這台裝置分色。要保留圖案與配色，請按「儲存設計」。","Images are processed on this device. Use Save design to keep your artwork and colors."]];
+for(const [cn,en] of strings105)translations.set(cn,en);
+
+// B10.5. Export the current meshes directly. Plate coordinates are those of the
+// embedded H2C template, in millimeters. No camera or animation transform is used.
+const package105={
+ title:'Storage Box', application:'BambuStudio-02.09.02.65',
+ type:'application/vnd.ms-package.3dmanufacturing-3dmodel+xml',
+ link:'http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel',
+ thumb:'http://schemas.openxmlformats.org/package/2006/relationships/metadata/thumbnail',
+ xml:'<?xml version="1.0" encoding="UTF-8"?>\n',
+ model:'<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02" xmlns:BambuStudio="http://schemas.bambulab.com/package/2021" xmlns:p="http://schemas.microsoft.com/3dmanufacturing/production/2015/06" requiredextensions="p">',
+ version:'<metadata name="BambuStudio:3mfVersion">1</metadata>',
+ paths:[[175,160],[571,160],[175,-224]],
+ file:'3D/3dmodel.model'
+};
+const uuid105=n=>n.toString(16).padStart(8,'0')+'-71b9-4f2e-b923-61a28ae9e50d';
+const meta105=(name,value)=>'<metadata key="'+name+'" value="'+xml10(value)+'"/>';
+const metaMap105=items=>Object.entries(items).map(([k,v])=>meta105(k,v)).join('');
+const rel105=arr=>package105.xml+'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+arr.map(([path,type],i)=>'<Relationship Target="/'+path+'" Id="rel-'+(i+1)+'" Type="'+type+'"/>').join('')+'</Relationships>';
+function matrix105(x=0,y=0,z=0){return '1 0 0 0 1 0 0 0 1 '+[x,y,z].map(val10).join(' ')}
+function bounds105(parts){
+ const lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x);
+ for(const {p,f} of parts){
+  if(!p?.length||!f?.length||p.length%3||f.length%3)throw Error('Empty mesh');
+  for(let i=0;i<p.length;i+=3)for(let k=0;k<3;k++){
+   const a=p[i+k];lo[k]=Math.min(lo[k],a);hi[k]=Math.max(hi[k],a)
+  }
+  for(let j=0;j<f.length;j++)if(f[j]*3>=p.length)throw Error('Mesh index');
+ }
+ const span=hi.map((a,k)=>a-lo[k]);
+ if(!span.every(a=>Number.isFinite(a)&&a>0)||Math.abs(lo[2])>.001)throw Error('Mesh bounds');
+ return {lo,hi,span,mid:lo.map((a,k)=>(a+hi[k])/2)}
+}
+function snapshot105(){
+ const tileOn=$('tile').checked,artOn=liveArt10();
+ const art=artOn?colorArt10():null;
+ const blank=tileOn&&!artOn?meshPart10(3):null;
+ return {tileOn,art,blank,meshes:[0,1,2].map(meshPart10),size:dims.slice(),type:textureKind,texture:textureNames[textureKind],latch:latchSize(),tileSize:[tw,th],plus:$('expandFront').checked,paint:paint10.slice(),code:mwCode()}
+}
+async function plan105(state){
+ const {tileOn,art,blank,meshes,paint}=state;
+ const colored=art?cutColors10(await manifold10(),art.source,art.paths,art.colors,art.names,.60):[];
+ if(art&&!colored.length)throw Error('No printable regions');
+ // Assign the first filament to the main parts. The H2C slicer can report
+ // an empty material total on a single-material plate using only a higher slot.
+ const colors=[];
+ function use(color){
+  const c=color.toUpperCase();
+  if(!/^#[A-F0-9]{6}$/.test(c))throw Error('Invalid swatch');
+  if(!colors.includes(c))colors.push(c);
+  return colors.indexOf(c)+1
+ }
+ use(art?colored[0].color:paint[0]);
+ const parts=colored.map(v=>({...v,slot:use(v.color)}));
+ if(colors.length>8)throw Error('Material count');
+ const make=(i,label,items)=>{
+  const box=bounds105(items);
+  return {name:label,id:[2,4,6,8][i],no:i+1,path:'3D/Objects/object_'+(i+1)+'.model',items,box,plate:Math.min(i,2),faces:items.reduce((v,m)=>v+m.f.length/3,0)}
+ };
+ const objects=meshes.map((m,i)=>{const name=['Body',tileOn?'Tile lid':'Plain lid','Latch'][i];return make(i,name,[{...m,name,slot:1}])});
+ if(tileOn)objects.push(make(3,art?'Inlaid tile':'Blank tile',art?parts:[{...blank,name:'Tile',slot:1}]));
+ const plates=package105.paths.map(([x,y],i)=>({no:i+1,x,y,name:[ '1 Body',tileOn?'2 Tile lid':'2 Plain lid',tileOn?(art?'3 Latch and inlaid tile':'3 Latch and blank tile'):'3 Latch'][i],objects:objects.filter(o=>o.plate===i)}));
+ const gap=8,tileY=170,origin=160;
+ for(const p of plates)for(const ob of p.objects){
+  const {span,mid,lo}=ob.box;
+  let y=origin;
+  if(tileOn&&p.no===3)y=ob.no===4?tileY:tileY-objects[3].box.span[1]/2-gap-span[1]/2;
+  const x=p.x-mid[0],dy=p.y+y-origin-mid[1];
+  ob.place=[x,dy,-lo[2]];
+  ob.preview=[-mid[0],y-origin-mid[1],-lo[2]];
+  ob.items.forEach((m,j)=>m.id=ob.no===4&&j?8+j:ob.id-1);
+  if(span[0]>300||y-span[1]/2<12||y+span[1]/2>(p.no===3?212:307))throw Error('Plate bounds')
+ }
+ const profile=await stock10(colors.length);
+ if(!profile||profile.filament_colour.length!==colors.length)throw Error('Material profile');
+ const settings={...profile,filament_colour:colors.slice(),default_filament_colour:colors.slice(),
+  filament_map:colors.map(()=>'1'),filament_volume_map:colors.map(()=>'0'),filament_map_mode:'Auto For Flush',
+  print_sequence:'by layer',layer_height:'0.2',initial_layer_print_height:'0.2',enable_support:'0',enable_prime_tower:'1',
+  curr_bed_type:'Textured PEI Plate',wipe_tower_x:['15','15','135'],wipe_tower_y:['220','220','222'],
+  different_settings_to_system:profile.different_settings_to_system.slice()};
+ if(art){
+  Object.assign(settings,{wall_generator:'arachne',initial_layer_line_width:'0.4',infill_direction:'90',infill_wall_overlap:'25%'});
+  settings.different_settings_to_system[0]='initial_layer_line_width;infill_direction;infill_wall_overlap;wall_generator'
+ }
+ const name='StorageBox-'+state.size.join('x')+'-'+state.texture+(state.plus?'-Plus':'')+'-L'+state.latch+(tileOn?'-Tile'+state.tileSize.join('x')+(art?'-'+colors.length+'Color':''):'-Plain')+'-3Plates-H2C.3mf';
+ return {objects,plates,settings,colors,name,state}
+}
+function descriptors105(plan,previews){
+ const {plates,objects,colors,settings,state}=plan,pack=package105;
+ const ct=pack.xml+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="'+pack.type+'"/><Default Extension="png" ContentType="image/png"/></Types>';
+ const app='<metadata name="Application">'+pack.application+'</metadata>'+pack.version+
+  '<metadata name="Title">Storage Box '+state.size.join('x')+' - 3 plates</metadata><metadata name="Designer">Zack 3D</metadata><metadata name="Description">BoxCode '+state.code+'</metadata>';
+ let model=pack.xml+pack.model+app+'<resources>',props=pack.xml+'<config>',build='<build p:UUID="'+uuid105(500)+'">';
+ for(const ob of objects){
+  model+='<object id="'+ob.id+'" p:UUID="'+uuid105(100+ob.id)+'" type="model"><components>';
+  build+='<item objectid="'+ob.id+'" p:UUID="'+uuid105(600+ob.id)+'" transform="'+matrix105(...ob.place)+'" printable="1"/>';
+  props+='<object id="'+ob.id+'">'+metaMap105({name:ob.name,extruder:1})+'<metadata face_count="'+ob.faces+'"/>';
+  if(ob.no===1||(ob.no===2&&state.tileOn))props+=metaMap105({enable_support:1,support_type:'normal(auto)',support_style:'snug',support_threshold_angle:30,support_on_build_plate_only:0});
+  if(state.art&&ob.no!==4)props+=metaMap105({infill_wall_overlap:'15%',infill_direction:45,wall_generator:'classic'});
+  for(const [j,m]of ob.items.entries()){
+   model+='<component p:path="/'+ob.path+'" objectid="'+m.id+'" p:UUID="'+uuid105(200+m.id)+'" transform="'+matrix105()+'"/>';
+   props+='<part id="'+m.id+'" subtype="normal_part" uuid="'+uuid105(300+m.id)+'">'+
+    metaMap105({name:m.name,matrix:'1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1',extruder:m.slot,source_file:plan.name,source_object_id:ob.no-1,source_volume_id:j})+
+    '<mesh_stat face_count="'+m.f.length/3+'" edges_fixed="0" degenerate_facets="0" facets_removed="0" facets_reversed="0" backwards_edges="0"/></part>'
+  }
+  model+='</components></object>';props+='</object>'
+ }
+ model+='</resources>'+build+'</build></model>';
+ const refs=[[pack.file,pack.link]],files={};
+ for(const p of plates){
+  const maps=colors.map((_,j)=>p.no===3&&colors.length>1&&j===0?'2':'1').join(' ');
+  props+='<plate>'+metaMap105({plater_id:p.no,plater_name:p.name,locked:'false',filament_map_mode:'Auto For Flush',filament_maps:maps,filament_volume_maps:colors.map(()=>'0').join(' '),gcode_file:''});
+  if(previews[p.no-1]){
+   const path='Metadata/plate_'+p.no+'.png';
+   props+=meta105('thumbnail_file',path);files[path]=previews[p.no-1];
+   if(p.no===1)refs.push([path,pack.thumb])
+  }
+  for(const ob of p.objects)props+='<model_instance>'+metaMap105({object_id:ob.id,instance_id:0,identify_id:84+ob.no})+'</model_instance>';
+  props+='</plate>'
+ }
+ props+='<assemble/></config>';
+ return {...files,'[Content_Types].xml':ct,'_rels/.rels':rel105(refs),[pack.file]:model,
+  '3D/_rels/3dmodel.model.rels':rel105(objects.map(o=>[o.path,pack.link])),
+  'Metadata/model_settings.config':props,'Metadata/project_settings.config':JSON.stringify(settings)}
+}
+
+const tick105=()=>new Promise(r=>setTimeout(r,0));
+async function encode105(plan,previews=[],report=()=>{}){
+ const {objects,colors}=plan,h=package105,out=[];
+ let error=null,finished=false;
+ const zip=new fflate.Zip((err,data,last)=>{if(err)error=err;else{out.push(data);if(last)finished=true}});
+ function entry(name,level=5){
+  const rec=new fflate.ZipDeflate(name,{level});
+  zip.add(rec);
+  return (value,last=false)=>{
+   rec.push(typeof value==='string'?fflate.strToU8(value):value,last);
+   if(error)throw error
+  }
+ }
+ const total=objects.reduce((sum,o)=>sum+o.items.reduce((t,m)=>t+(m.p.length+m.f.length)/3,0),0);
+ let done=0,since=performance.now();
+ const step=async(n,pl)=>{
+  done+=n;
+  if(performance.now()-since>40){report(done/total,pl);await tick105();since=performance.now()}
+ };
+ for(const [name,buf] of Object.entries(descriptors105(plan,previews)))entry(name,name.endsWith('.png')?0:5)(buf,true);
+ const base='<basematerials id="50">'+colors.map((color,i)=>'<base name="Filament '+(i+1)+'" displaycolor="'+color+'FF"/>').join('')+'</basematerials>';
+ for(const ob of objects){
+  const push=entry(ob.path);
+  push(h.xml+h.model+h.version+'<resources>'+base);
+  for(const m of ob.items){
+   push('<object id="'+m.id+'" p:UUID="'+uuid105(m.id)+'" type="model" name="'+xml10(m.name)+'" pid="50" pindex="'+(m.slot-1)+'"><mesh><vertices>');
+   const {p,f}=m;
+   for(let i=0;i<p.length;){
+    const start=i,stop=Math.min(i+3*4096,p.length);
+    let t='';
+    for(;i<stop;i+=3)t+='<vertex x="'+val10(p[i])+'" y="'+val10(p[i+1])+'" z="'+val10(p[i+2])+'"/>';
+    push(t);await step((stop-start)/3,ob.plate)
+   }
+   push('</vertices><triangles>');
+   for(let i=0;i<f.length;){
+    const start=i,stop=Math.min(i+3*6144,f.length);
+    let t='';
+    for(;i<stop;i+=3)t+='<triangle v1="'+f[i]+'" v2="'+f[i+1]+'" v3="'+f[i+2]+'"/>';
+    push(t);await step((stop-start)/3,ob.plate)
+   }
+   push('</triangles></mesh></object>')
+  }
+  push('</resources></model>',true);
+  report(done/total,ob.plate);await tick105()
+ }
+ zip.end();
+ if(error||!finished)throw error||Error('Incomplete archive');
+ return new Blob(out,{type:'model/3mf'})
+}
+// Small plate previews use the same print meshes. Keep the editor camera independent.
+function thumbs105(plan){
+ if(!renderer||renderer.getContext().isContextLost())return [];
+ const sz=384,ctx=document.createElement('canvas');ctx.width=ctx.height=sz;
+ const g=ctx.getContext('2d'),buf=new Uint8Array(sz*sz*4),image=g.createImageData(sz,sz);
+ const old=renderer.getRenderTarget(),oldColor=renderer.getClearColor(new T.Color()).clone(),alpha=renderer.getClearAlpha();
+ const target=new T.WebGLRenderTarget(sz,sz,{depthBuffer:true});
+ target.texture.colorSpace=T.SRGBColorSpace;
+ const results=[];
+ try{
+  renderer.setRenderTarget(target);renderer.setClearColor(0,0);
+  for(const plate of plan.plates){
+   const group=new T.Scene(),materials=[],geoList=[];
+   const light=new T.DirectionalLight(0xffffff,2.4);light.position.set(-2,-3,5);
+   group.add(light);group.add(new T.AmbientLight(0xffffff,1.5));
+   try{
+    for(const ob of plate.objects)for(const m of ob.items){
+     const geo=new T.BufferGeometry();geoList.push(geo);
+     geo.setAttribute('position',new T.BufferAttribute(m.p,3));geo.setIndex(new T.BufferAttribute(m.f,1));
+     const mat=new T.MeshStandardMaterial({color:plan.colors[m.slot-1],roughness:.75,flatShading:true});materials.push(mat);
+     const obj=new T.Mesh(geo,mat);obj.position.set(...ob.preview);group.add(obj)
+    }
+    const box=new T.Box3();
+    for(const ob of plate.objects)for(const arm of [ob.box.lo,ob.box.hi])box.expandByPoint(new T.Vector3(...arm).add(new T.Vector3(...ob.preview)));
+    const center=box.getCenter(new T.Vector3()),camera=new T.OrthographicCamera(-1,1,1,-1,.1,1500);
+    camera.up.set(0,0,1);camera.position.copy(center).add(new T.Vector3(275,-385,385));camera.lookAt(center);camera.updateMatrixWorld(true);
+    const ext=box.clone().applyMatrix4(camera.matrixWorldInverse).getSize(new T.Vector3()),r=.55*Math.max(ext.x,ext.y);
+    Object.assign(camera,{left:-r,right:r,top:r,bottom:-r});camera.updateProjectionMatrix();
+    renderer.clear();renderer.render(group,camera);renderer.readRenderTargetPixels(target,0,0,sz,sz,buf);
+    for(let j=0;j<sz;j++)image.data.set(buf.subarray(j*sz*4,(j+1)*sz*4),(sz-j-1)*sz*4);
+    g.putImageData(image,0,0);results.push(new Uint8Array(un(ctx.toDataURL('image/png').split(',')[1])))
+   }finally{materials.forEach(m=>m.dispose());geoList.forEach(g=>g.dispose())}
+  }
+ }catch(e){console.warn('Optional plate previews:',e);return []}
+ finally{renderer.setRenderTarget(old);renderer.setClearColor(oldColor,alpha);target.dispose()}
+ return results
+}
+
+const tr105=n=>tx(...strings105[n]);
+let reading105=0,task105=null;
+function waitImage105(){
+ if(!$('tile').checked||!reading105||reading105!==token)return false;
+ const el=$('print10').open?'fileMsg':'artmsg';
+ if(el==='artmsg')chooseTab10(3,'artmsg');
+ $(el).textContent=tr105(55);
+ return true
+}
+function openTile105(){
+ chooseTab10(3);
+ if(!$('tile').checked){
+  if(picture===fish)$('fit').value='contain';
+  $('enableTile10').click()
+ }
+ $('editor').scrollTop=0;
+ $('t3').focus({preventScroll:true})
+}
+function showPlates105(work,plan,thumbs){
+ function image(el,bytes){
+  if(!bytes){el.hidden=true;return}
+  const url=URL.createObjectURL(new Blob([bytes],{type:'image/png'}));work.urls.push(url);
+  el.src=url;el.hidden=false
+ }
+ const {tileOn,art,type,tileSize}=plan.state;
+ const captions=[27,tileOn?29:28,art?32:tileOn?31:30];
+ const cards=plan.plates.map((plate,i)=>{
+  const figure=document.createElement('figure'),img=document.createElement('img'),number=document.createElement('span'),label=document.createElement('figcaption');
+  img.alt='';image(img,thumbs[i]);number.textContent='0'+plate.no;label.textContent=tr105(captions[i]);
+  figure.append(number,img,label);return figure
+ });
+ $('plates105').replaceChildren(...cards);
+ $('shared105').textContent=tr105(24);
+ $('artCheck105').hidden=!art;
+ if(art){
+  image($('face105'),art.thumb);
+  $('face105').style.aspectRatio=tileSize.join('/');
+  $('face105').style.width=62*tileSize[0]/Math.max(...tileSize)+'px'
+ }
+ $('support105').textContent=tr105(tileOn?25:26);
+ $('fuzzy105').hidden=type!==4;
+ $('slots105').replaceChildren(...plan.colors.map((hex,n)=>{
+  const slot=document.createElement('span'),chip=document.createElement('i');
+  chip.style.backgroundColor=hex;slot.title=hex;slot.setAttribute('aria-label',(n+1)+' · '+hex);slot.append(chip,String(n+1));
+  return slot
+ }));
+ $('content105').hidden=false
+}
+function release105(){
+ const old=task105;task105=null;
+ if(!old)return;
+ for(const url of old.urls)URL.revokeObjectURL(url);
+ $('face105').removeAttribute('src');
+ $('plates105').replaceChildren()
+}
+async function whole105(){
+ if(busy10||compareState10||waitImage105())return;
+ if(!applyCode()){if($('print10').open)$('print10').close();chooseTab10(1,'code');$('code').focus();return}
+ if($('print10').open)$('print10').close();
+ const panel=$('result105');
+ release105();
+ const work=task105={urls:[]};
+ const check=()=>{if(work!==task105||!panel.open)throw new DOMException('Canceled','AbortError')};
+ const set=n=>{$('bar105').value=n;$('pc105').textContent=n+'%'};
+ const locked=all10('.whole105,#export10,.pieceFile,#bundle10,#artMf10,#artObj10,#tileSTL,#download').filter(x=>!x.disabled);
+ busy10=true;locked.forEach(x=>x.disabled=true);
+ try{
+  $('content105').hidden=$('again105').hidden=$('fix105').hidden=$('warning105').hidden=true;
+  $('head105').textContent=tr105(35);$('close105').textContent=tr105(52);
+  $('progress105').hidden=false;set(2);
+  $('summary105').textContent=dims.join(' × ')+' mm';
+  panel.showModal();panel.scrollTop=0;
+  await new Promise(r=>setTimeout(r,35));check();
+  const state=snapshot105();set(10);await tick105();check();
+  if(state.art&&new Set(state.art.colors.map(c=>c.toUpperCase())).size<2)throw Error('OnlyOne');
+  const plan=await plan105(state);check();
+  if(state.art&&plan.colors.length<2)throw Error('OnlyOne');
+  set(19);await tick105();check();
+  const thumbs=thumbs105(plan);
+  showPlates105(work,plan,thumbs);set(24);
+  const blob=await encode105(plan,thumbs,f=>{check();set(24+Math.round(f*75))});
+  check();
+  work.send=()=>downloadBytes10(blob,plan.name,'model/3mf');
+  $('head105').textContent=tr105(34);$('progress105').hidden=true;
+  $('summary105').textContent=state.size.join(' × ')+' mm · '+(blob.size/1048576).toFixed(1)+' MB';
+  $('again105').hidden=false;$('close105').textContent=tr105(51);
+  work.send()
+ }catch(e){
+  if(e.name==='AbortError'||work!==task105||!panel.open)return;
+  const art=liveArt10();
+  $('head105').textContent=tr105(54);$('progress105').hidden=$('content105').hidden=true;
+  $('warning105').textContent=e.message==='OnlyOne'?tr105(36):art?tr105(56):tr105(57);
+  $('warning105').hidden=false;$('fix105').hidden=!art;
+  $('close105').textContent=tr105(51);
+  if(e.message!=='OnlyOne')console.warn('3MF',e)
+ }finally{
+  busy10=false;locked.forEach(x=>x.disabled=false);syncCompare10()
+ }
+}
+function setup105(){
+ $('goArt105').onclick=$('mwArt105').onclick=openTile105;
+ all10('.whole105').forEach(button=>button.onclick=whole105);
+ $('result105').addEventListener('close',()=>{if(!$('result105').open)release105()});
+ $('again105').onclick=()=>task105?.send?.();
+ $('fix105').onclick=()=>{$('result105').close();chooseTab10(3,'artmsg')};
+ const updateLang=()=>$('frameNote105').textContent=tr105($('shift11').hidden?14:13);
+ $('language').addEventListener('change',updateLang);window.addEventListener('languagechange',updateLang);
+ window.addEventListener('hashchange',()=>{if(location.hash==='#art'&&!compareState10&&!document.querySelector('dialog[open]'))openTile105()});
+ updateLang()
+}
+initLanguage();paints10();controls10();gestures10();tile();color(0);update();ready10();mwSetup();setup105();
 try{renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;new ResizeObserver(resize).observe(canvas);resize()}catch(e){say('err','請啟用瀏覽器的 WebGL 硬體加速後重試。','Enable WebGL hardware acceleration in your browser and try again.');console.error(e)}
 </script></body></html>
