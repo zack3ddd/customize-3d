@@ -472,9 +472,14 @@ html:lang(en) .lidControls button .ic{display:none}
 #make3 svg{width:17px;height:17px}
 #make3 .compact3{display:none}
 #artMake3{width:100%;margin-top:10px}
-#makerWait3{display:flex;gap:9px;align-items:flex-start;line-height:1.6;font-size:13px;padding-top:10px;margin-top:10px;border-top:1px solid #d8e5dd;color:#425c54}
-#makerWait3:before{content:'';width:7px;height:7px;border-radius:50%;flex:0 0 auto;background:#bc7338;margin-top:7px}
-#makerWait3 b,#notice3 strong{font-weight:700}
+#makerGuide3{line-height:1.6;font-size:13px;padding-top:10px;margin-top:10px;border-top:1px solid #d8e5dd;color:#35514a}
+.mwModel3{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;color:#105c50;font-size:13px;line-height:1.35;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.mwModel3 svg{flex:none}.mwModel3:hover{color:#083d33}.mwModel3:focus-visible{outline:2px solid #237967;outline-offset:3px}
+.artExport105 .mwModel3{margin-top:4px}
+#return3 #plates112{color:#195f52;font-size:13px;font-weight:700;margin-top:2px}
+#notice3 strong{font-size:14px;line-height:1.5}
+#notice3 .mwGo3{width:100%;min-height:44px;padding:10px 12px;gap:7px;background:#155d51;color:#fff;margin-top:11px;font-size:14px;border-radius:11px;text-decoration:none}
+#notice3 .mwGo3:hover{background:#0e493f}
 #return3{width:min(458px,calc(100vw - 24px));overflow:auto;max-height:calc(100dvh - 30px);border:1px solid #d5e1da;padding:0;background:white;color:var(--ink);border-radius:21px;box-shadow:0 20px 90px #112c2536}
 #return3 .dialogTitle{padding:17px 20px 13px;gap:6px}
 #return3 :is(.dialogTitle h2,.inner3 p){margin:0}
@@ -501,10 +506,33 @@ html:lang(en) .lidControls button .ic{display:none}
 @media(max-width:419px){#make3 .compact3{display:block}#make3 .wide3{display:none}#topstrip .actions #make3{padding:0 8px}#return3 .inner3{padding:12px 15px 16px}#return3 .btn{font-size:13px;padding:9px 10px}#return3 .dialogTitle{padding:13px 15px}#sample3 canvas{width:86px;height:62px}#return3 #sample3{gap:10px}}
 @media(max-width:359px){#topstrip .actions #make3{font-size:11.5px;padding-inline:6px}}
 
+#return3 #notice3 strong,#return3 #notice3 p{display:block;text-wrap:balance}
+#makerGuide3>span{display:block}
+#makerGuide3>span,#mwBridge .bridge105 .note,.artExport105 .note,#artRoute105{text-wrap:pretty}
+#makerGuide3>span,#mwBridge .bridge105 .note,.artExport105 .note{max-width:36em;text-wrap:balance}
+#notice3 .mwGo3{text-align:center}
+@media(max-width:480px){
+ #return3 #ready3{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 9px;margin-bottom:6px}
+ #ready3>.row{grid-area:1/1;gap:9px;justify-content:flex-start}
+ #return3 #key3{display:contents}
+ #return3 #key3 input{grid-area:2/1/3/-1;width:100%;padding:9px;letter-spacing:-.15px}
+ #return3 #copy3{grid-area:1/2;min-width:66px;min-height:36px;padding-block:6px}
+ #return3 #sample3{margin-bottom:10px}
+}
+@media(max-width:359px){
+ #return3 #key3 input{font-size:14px;letter-spacing:-.3px}
+ #return3 .dialogTitle h2{font-size:16px}
+ #return3 .inner3{padding-inline:12px}
+ #return3 #notice3{padding:10px}
+ #return3 #notice3 .mwGo3{font-size:13px;gap:4px;padding:9px 6px}
+ #return3 #privacy3{margin:9px 0}
+ #return3 #sample3{margin-bottom:5px}
+ #return3 .dialogTitle{padding:9px 12px}
+}
 </style>
 <body>
 <header id="topstrip">
- <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B11</span></div>
+ <div class="brand"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#155D51"/><path d="m7 16 15-7 15 7-15 7Z" fill="#fff8ea"/><path d="M7 19v10l14 7V26zm30 0v10l-14 7V26Z" fill="#f2d5aa"/><path d="M16 23v3l5 2.5V25Z" fill="#d97645"/><path d="M37 19v10l-14 7V26Z" fill="#fffbf0"/></svg><b>Zack 3D</b><span class="vertical"></span><span class="lab">模型實驗室</span><span class="release">B11.2</span></div>
  <div class="actions">
  <button id="undo10" class="ico" title="復原" aria-label="復原" disabled><svg class="ic undo" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 3 11l6 6M3 11h11a6 6 0 0 1 6 6v2"/></svg></button>
  <button id="redo10" class="ico" title="重做" aria-label="重做" disabled><svg class="ic redo" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l6 6-6 6m6-6H10a6 6 0 0 0-6 6v2"/></svg></button>
@@ -565,7 +593,7 @@ html:lang(en) .lidControls button .ic{display:none}
     <hr>
     <div class="row subRow"><h3>快速配色</h3><button class="reset" id="showColors"><span id="quickName"></span><svg class="ic next" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
     <div id="quickColors" class="swatches"></div>
-    <div class="guide105" id="artIntro105"><div class="row"><b>想在盒蓋上加圖案？</b><button class="reset link105" id="goArt105"><span>前往飾板</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div><p class="note">到「飾板」上傳圖片或試用四色魚。</p><div id="makerWait3"><div><b>MakerWorld 下載尚未開放。</b> <span>先複製設計碼，或按「儲存設計」留著下次修改。</span></div></div></div>
+    <div class="guide105" id="artIntro105"><div class="row"><b>想在盒蓋上加圖案？</b><button class="reset link105" id="goArt105"><span>前往飾板</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div><p class="note">到「飾板」上傳圖片或試用四色魚。</p><div id="makerGuide3"><span>複製設計碼後，回 MakerWorld 按「定制」，把整段貼到 BoxCode。</span><a class="mwModel3" data-mw-model href="https://makerworld.com/zh-tw/models/3905166" target="_blank" rel="noopener noreferrer"><span>開啟 MakerWorld 作品頁</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 18 6M7 6h11v11"/></svg></a></div></div>
    </section>
    <section id="page1" role="tabpanel" aria-labelledby="t1" hidden>
     <div class="row titleRow"><h2>盒子尺寸</h2><button class="utility" id="showDims" aria-pressed="false"><svg class="ic ruler" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 15 13-13 7 7L9 22zM12 5l3 3M9 8l2 2M6 11l3 3"/></svg><span>標示尺寸</span></button></div>
@@ -579,7 +607,7 @@ html:lang(en) .lidControls button .ic{display:none}
       <p class="note">匯入舊版 Z1 或尺寸碼</p>
       <div class="mwLine"><input type="text" id="mwPaste" autocapitalize="characters" autocomplete="off" spellcheck="false" maxlength="96" aria-label="貼上舊版 Z1 或尺寸碼" aria-describedby="mwStatus" dir="ltr"><button id="mwApply" type="button">套用</button></div>
       <output id="mwStatus" role="status" aria-live="polite"></output>
-      <div class="bridge105"><p class="note">MakerWorld 下載尚未開放。</p><button class="reset link105" id="mwArt105"><span>前往飾板</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
+      <div class="bridge105"><p class="note">複製設計碼後，回 MakerWorld 按「定制」，把整段貼到 BoxCode。</p><div><a class="mwModel3" data-mw-model href="https://makerworld.com/zh-tw/models/3905166" target="_blank" rel="noopener noreferrer"><span>開啟 MakerWorld 作品頁</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 18 6M7 6h11v11"/></svg></a></div><button class="reset link105" id="mwArt105"><span>前往飾板</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></div>
      </div>
     </details>
     <div class="cols"><small>方向</small><b>盒身外尺寸</b><b>容量內尺寸</b></div><div id="fields"></div><div class="note"><div id="inside"></div>內寬深量下盒直壁，高度量合蓋中央淨空。圓角處較窄，外尺寸不含外凸紋路與後鉸鏈。<div id="hingeInfo"></div></div><hr><div id="pocketPanel"><label class="row toggle"><b>前扣兩側擴容</b><input type="checkbox" role="switch" id="expandFront" autocomplete="off"></label>
@@ -615,7 +643,7 @@ html:lang(en) .lidControls button .ic{display:none}
  </details>
 </div>
 <div id="artmsg" role="status" class="note">選用範例，或上傳純色圖案來分件。</div><div id="partsBox10" hidden>
-<div class="artExport105"><p class="note">圖案和配色會一起存入設計碼。</p><button type="button" class="btn primary" id="artMake3" data-code3 aria-haspopup="dialog" aria-controls="return3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5v-.5A1.5 1.5 0 0 0 13.5 3h-9A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H5"/></svg><span>複製設計碼</span></button><div id="partResult10" role="status" class="note"></div></div>
+<div class="artExport105"><p class="note">調好圖片和配色後，複製設計碼，回 MakerWorld 按「定制」。</p><button type="button" class="btn primary" id="artMake3" data-code3 aria-haspopup="dialog" aria-controls="return3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5v-.5A1.5 1.5 0 0 0 13.5 3h-9A1.5 1.5 0 0 0 3 4.5v9A1.5 1.5 0 0 0 4.5 15H5"/></svg><span>複製設計碼</span></button><a class="mwModel3" data-mw-model href="https://makerworld.com/zh-tw/models/3905166" target="_blank" rel="noopener noreferrer"><span>開啟 MakerWorld 作品頁</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 18 6M7 6h11v11"/></svg></a><div id="partResult10" role="status" class="note"></div></div>
 
 
 
@@ -691,13 +719,17 @@ html:lang(en) .lidControls button .ic{display:none}
 <dialog id="return3" aria-labelledby="title3">
  <div class="row dialogTitle"><h2 id="title3">MakerWorld 設計碼</h2><button class="ico" data-dismiss aria-label="關閉"><svg class="ic x" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
  <div class="inner3">
-  <div id="sample3"><canvas id="preview3" aria-hidden="true" width="200" height="144"></canvas><div><strong id="dims3"></strong><p id="desc3"></p><div id="inks3" aria-hidden="true"></div></div></div>
+  <div id="sample3"><canvas id="preview3" aria-hidden="true" width="200" height="144"></canvas><div><strong id="dims3"></strong><p id="desc3"></p><p id="plates112"></p><div id="inks3" aria-hidden="true"></div></div></div>
   <div id="ready3">
    <div class="row"><b class="mono3">BoxCode</b><small id="nchar3"></small></div>
    <div id="key3"><input id="text3" readonly dir="ltr" aria-label="設計碼" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn primary" id="copy3" type="button"><span>複製</span></button></div>
   </div>
   <p id="status3" role="status" aria-live="polite"></p>
-  <div id="notice3"><strong>MakerWorld 下載尚未開放。</strong><p>上架後，從這款置物盒的 MakerWorld 作品頁選「自訂」，將整段代碼貼到 BoxCode。</p></div>
+  <div id="notice3">
+   <strong>按綠色「定制」，將完整設計碼貼到 BoxCode。</strong>
+   <p>按 Generate 生成模型，再按 Download 下載 3MF。</p>
+   <a class="mwModel3 mwGo3" data-mw-model href="https://makerworld.com/zh-tw/models/3905166" target="_blank" rel="noopener noreferrer"><span>開啟 MakerWorld 作品頁</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 18 6M7 6h11v11"/></svg></a>
+  </div>
   <p id="privacy3" class="note">設計碼會記錄盒型、配色和飾板的分色輪廓。要保留原圖和取景，請另存設計檔。</p>
   <div class="foot3"><button type="button" class="btn secondary" data-dismiss>繼續設計</button><button type="button" id="file3" class="btn secondary">儲存設計檔</button></div>
  </div>
@@ -755,6 +787,7 @@ function say(id,cn,en){messages.set(id,[cn,en]);$(id).textContent=english?en:cn}
 const region=(new URLSearchParams(location.search).get('country')||new URLSearchParams(location.search).get('region')||'').toUpperCase();function switchLang(){
  const lang=pref==='auto'?(region?(['TW','CN','HK','MO','SG'].includes(region)?'zh-Hant':'en'):detectLocale(navigator.language)):pref;
  english=lang==='en';document.documentElement.lang=lang;
+ for(const link of document.querySelectorAll('[data-mw-model]'))link.href=english?'https://makerworld.com/en/models/3905166':'https://makerworld.com/zh-tw/models/3905166';
  for(const apply of labels)apply();
  for(const [id,pair] of messages)$(id).textContent=pair[+english];
  $('language').value=pref;
@@ -3171,7 +3204,7 @@ function setup105(){
  window.addEventListener('hashchange',()=>{if(location.hash==='#art'&&!compareState10&&!document.querySelector('dialog[open]'))openTile105()});
  updateLang()
 }
-for(const [cn,en] of [["複製設計碼", "Copy code"], ["設計碼", "Design code"], ["MakerWorld 下載尚未開放。", "MakerWorld downloads aren’t available yet."], ["先複製設計碼，或按「儲存設計」留著下次修改。", "Copy your code or select Save design to edit it later."], ["到「飾板」上傳圖片或試用四色魚。", "Upload an image or try the fish in the Tile tab."], ["設計碼會記錄盒型、配色和飾板的分色輪廓。要保留原圖和取景，請另存設計檔。", "Your code includes the box, colors and tile outlines. Save a design file to keep the image and framing."], ["圖片在這台裝置上處理。設計碼可以重建圖案，請只分享你願意公開的內容。", "Images are processed on this device. Your code can reproduce the artwork. Share it only if you’re comfortable sharing the design."], ["上架後，從這款置物盒的 MakerWorld 作品頁選「自訂」，將整段代碼貼到 BoxCode。", "Once the model is live, choose Customize on its MakerWorld page and paste the entire code into BoxCode."], ["上傳圖片或試用四色魚。調好取景和配色後，整盒只要一組設計碼。", "Upload an image or try the four-color fish. Adjust the framing and colors, then copy one code for the entire box."], ["盒身、盒蓋、前扣和飾板的配色會一起存入設計碼。", "The design code includes the colors of the body, lid, latch and tile."], ["匯入舊版 Z1 或尺寸碼", "Import a legacy Z1 or size code"], ["進階配合", "Advanced fit"], ["先存下設計碼", "Keep your design code"], ["複製", "Copy"], ["儲存設計檔", "Save design file"], ["回到設計", "Back to design"], ["盒型與飾板", "Box and tile"], ["複製整段代碼", "Copy the entire code"], ["下載尚未開放", "Downloads coming soon"], ["儲存後可從「我的設計」繼續編輯。", "Save to continue in My designs."], ["這組碼包含圖案的分色輪廓和配色。", "The code includes your artwork outlines and colors."], ["調好盒型與配色後，複製設計碼。", "Customize the box and colors, then copy your code."], ["加上飾板，就可以上傳圖片或試用四色魚。", "Enable the tile to upload artwork or try the four-color fish."], ["Z1 或 9、12 位尺寸碼", "Z1 or 9/12-digit size code"], ["圖案和配色會一起存入設計碼。", "Your code includes artwork and colors."], ["在這台裝置上儲存", "Save on this device"], ["繼續設計", "Keep designing"], ["作者離線版", "Offline creator edition"], ["MakerWorld 設計碼", "MakerWorld design code"], ["開啟 MakerWorld 作品頁", "Open model on MakerWorld"], ["從這款置物盒的作品頁選「自訂」，將整段代碼貼到 BoxCode。", "Choose Customize on this model page and paste the entire code into BoxCode."], ["產生並下載三盤 3MF，用 Bambu Studio 開啟專案。確認機型、線材和支撐後再切片。", "Generate and download the three-plate 3MF. Open it as a project in Bambu Studio. Check the printer, filaments and supports before slicing."], ["從本機載入的設計碼不含原圖。", "The design code does not include the original image."], ["貼上舊版 Z1 或尺寸碼", "Paste a legacy Z1 or size code"], ["可從先前儲存的 MTL 匯入配色。材質名稱需相同，只會套用純色。", "Import colors from a saved MTL file with matching material names. Solid colors only."]])translations.set(cn,en);
+for(const [cn,en] of [["複製設計碼", "Copy code"], ["設計碼", "Design code"], ["到「飾板」上傳圖片或試用四色魚。", "Upload an image or try the fish in the Tile tab."], ["設計碼會記錄盒型、配色和飾板的分色輪廓。要保留原圖和取景，請另存設計檔。", "Your code includes the box, colors and tile outlines. Save a design file to keep the image and framing."], ["圖片在這台裝置上處理。設計碼可以重建圖案，請只分享你願意公開的內容。", "Images are processed on this device. Your code can reproduce the artwork. Share it only if you’re comfortable sharing the design."], ["上傳圖片或試用四色魚。調好取景和配色後，整盒只要一組設計碼。", "Upload an image or try the four-color fish. Adjust the framing and colors, then copy one code for the entire box."], ["盒身、盒蓋、前扣和飾板的配色會一起存入設計碼。", "The design code includes the colors of the body, lid, latch and tile."], ["匯入舊版 Z1 或尺寸碼", "Import a legacy Z1 or size code"], ["進階配合", "Advanced fit"], ["先存下設計碼", "Keep your design code"], ["複製", "Copy"], ["儲存設計檔", "Save design file"], ["回到設計", "Back to design"], ["盒型與飾板", "Box and tile"], ["複製整段代碼", "Copy the entire code"], ["儲存後可從「我的設計」繼續編輯。", "Save to continue in My designs."], ["這組碼包含圖案的分色輪廓和配色。", "The code includes your artwork outlines and colors."], ["調好盒型與配色後，複製設計碼。", "Customize the box and colors, then copy your code."], ["加上飾板，就可以上傳圖片或試用四色魚。", "Enable the tile to upload artwork or try the four-color fish."], ["Z1 或 9、12 位尺寸碼", "Z1 or 9/12-digit size code"], ["圖案和配色會一起存入設計碼。", "Your code includes artwork and colors."], ["在這台裝置上儲存", "Save on this device"], ["繼續設計", "Keep designing"], ["作者離線版", "Offline creator edition"], ["MakerWorld 設計碼", "MakerWorld design code"], ["開啟 MakerWorld 作品頁", "Open model on MakerWorld"], ["從本機載入的設計碼不含原圖。", "The design code does not include the original image."], ["貼上舊版 Z1 或尺寸碼", "Paste a legacy Z1 or size code"], ["可從先前儲存的 MTL 匯入配色。材質名稱需相同，只會套用純色。", "Import colors from a saved MTL file with matching material names. Solid colors only."], ["複製設計碼後，回 MakerWorld 按「定制」，把整段貼到 BoxCode。", "Copy the design code, return to MakerWorld and select Customize. Paste the full code into BoxCode."], ["按綠色「定制」，將完整設計碼貼到 BoxCode。", "Select the green Customize button and paste the full code into BoxCode."], ["按 Generate 生成模型，再按 Download 下載 3MF。", "Select Generate, then Download to get the 3MF."], ["調好圖片和配色後，複製設計碼，回 MakerWorld 按「定制」。", "After adjusting the artwork and colors, copy the design code and select Customize on MakerWorld."]])translations.set(cn,en);
 // BoxCode 3. One local, self-contained recipe. No original image file or network lookup.
 // Values use the same units and constraints as Z1. Each 2-character coordinate
 // covers one axis of the current tile on 4095 intervals. The final four symbols
@@ -3259,7 +3292,8 @@ function open3(){
  const d=$('return3'),art=t?.art,tileOn=$('tile').checked;
  $('dims3').textContent=dims.join(' × ')+' mm';
  const sz=tw+' × '+th+' mm';
- $('desc3').textContent=tx(...wallTitles10[textureKind])+' · '+(tileOn?tx('飾板 ','Tile ')+sz:tx('素蓋','Plain lid'))+(art?' · '+art.colors.length+tx(' 色',' colors'):'');
+ $('desc3').textContent=tx(...wallTitles10[textureKind])+(tileOn?' · '+tx('飾板 ','Tile ')+sz:'')+(art?' · '+art.colors.length+tx(' 色',' colors'):'');
+ $('plates112').textContent=tileOn?tx('有飾板共 4 盤','With a tile · 4 plates'):tx('素蓋共 3 盤','Plain lid · 3 plates');
  $('inks3').replaceChildren(...(art?art.colors:paint10.slice(0,tileOn?4:3)).map(c=>{const el=document.createElement('i');el.style.backgroundColor=c;return el}));
  const p=$('preview3'),g=p.getContext('2d');g.clearRect(0,0,p.width,p.height);
  if(art){const f=Math.min(188/tw,138/th);g.drawImage(thumb,(200-f*tw)/2,(144-f*th)/2,f*tw,f*th)}
@@ -3278,7 +3312,7 @@ function setup3(){
  for(const el of all10('[data-code3]'))el.addEventListener('click',open3);
  $('copy3').onclick=copy3;$('text3').onclick=e=>e.target.select();
  $('file3').onclick=()=>saveFile10(newItem10());
- $('return3').addEventListener('close',()=>{$('text3').value='';$('status3').textContent=''})
+ $('return3').addEventListener('close',()=>{if($('return3').open)return;$('text3').value='';$('status3').textContent=''})
 }
 initLanguage();paints10();controls10();gestures10();tile();color(0);update();ready10();mwSetup();setup105();setup3();
 try{renderer=new T.WebGLRenderer({canvas,alpha:true,antialias:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;new ResizeObserver(resize).observe(canvas);resize()}catch(e){say('err','請啟用瀏覽器的 WebGL 硬體加速後重試。','Enable WebGL hardware acceleration in your browser and try again.');console.error(e)}
